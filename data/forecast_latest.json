@@ -1,45 +1,45 @@
 {
- "fetched": "2026-11-29T20:00",
- "issued": "2026-11-29T18:27:14+00:00",
+ "fetched": "2026-11-30T05:00",
+ "issued": "2026-11-30T07:42:20+00:00",
  "periods": [
   {
-   "name": "Tonight",
-   "startTime": "2026-11-29T19:00:00-08:00",
+   "name": "Overnight",
+   "startTime": "2026-11-30T05:00:00-08:00",
    "isDaytime": false,
    "temperature": 30,
-   "windSpeed": "13 to 18 mph",
-   "shortForecast": "Rain And Snow",
-   "detailedForecast": "Rain and snow before 11pm, then a chance of rain and snow between 11pm and midnight, then rain and snow likely between midnight and 1am, then a chance of rain and snow between 1am and 2am, then rain and snow. Mostly cloudy. Low around 30, with temperatures rising to around 32 overnight. Wind chill values as low as 20. South southeast wind 13 to 18 mph, with gusts as high as 36 mph. Chance of precipitation is 80%. New snow accumulation of 1 to 3 inches possible.",
-   "pop": 79
+   "windSpeed": "23 mph",
+   "shortForecast": "Chance Rain And Snow",
+   "detailedForecast": "A chance of rain and snow. Cloudy. Low around 30, with temperatures rising to around 32 overnight. Wind chill values as low as 20. South southeast wind around 23 mph, with gusts as high as 39 mph. Chance of precipitation is 50%. New snow accumulation of 1 to 3 inches possible.",
+   "pop": 54
   },
   {
    "name": "Monday",
    "startTime": "2026-11-30T06:00:00-08:00",
    "isDaytime": true,
    "temperature": 33,
-   "windSpeed": "10 to 22 mph",
+   "windSpeed": "17 to 25 mph",
    "shortForecast": "Rain And Snow",
-   "detailedForecast": "Rain and snow. Cloudy, with a high near 33. Wind chill values as low as 19. South southeast wind 10 to 22 mph, with gusts as high as 41 mph. Chance of precipitation is 100%. New snow accumulation of 4 to 8 inches possible.",
-   "pop": 97
+   "detailedForecast": "Rain and snow. Cloudy, with a high near 33. Wind chill values as low as 18. South southeast wind 17 to 25 mph, with gusts as high as 41 mph. Chance of precipitation is 100%. New snow accumulation of 5 to 9 inches possible.",
+   "pop": 98
   },
   {
    "name": "Monday Night",
    "startTime": "2026-11-30T18:00:00-08:00",
    "isDaytime": false,
-   "temperature": 29,
-   "windSpeed": "13 to 17 mph",
+   "temperature": 30,
+   "windSpeed": "16 to 22 mph",
    "shortForecast": "Rain And Snow",
-   "detailedForecast": "Rain and snow. Cloudy. Low around 29, with temperatures rising to around 31 overnight. Wind chill values as low as 20. Southwest wind 13 to 17 mph, with gusts as high as 38 mph. Chance of precipitation is 100%. New snow accumulation of 1 to 3 inches possible.",
-   "pop": 97
+   "detailedForecast": "Rain and snow. Mostly cloudy. Low around 30, with temperatures rising to around 32 overnight. Wind chill values as low as 21. South southwest wind 16 to 22 mph, with gusts as high as 41 mph. Chance of precipitation is 80%. New snow accumulation of 2 to 4 inches possible.",
+   "pop": 82
   },
   {
    "name": "Tuesday",
    "startTime": "2026-12-01T06:00:00-08:00",
    "isDaytime": true,
-   "temperature": 31,
-   "windSpeed": "8 to 15 mph",
-   "shortForecast": "Chance Light Snow",
-   "detailedForecast": "A chance of snow before 4pm. Mostly cloudy, with a high near 31. Wind chill values as low as 18. West southwest wind 8 to 15 mph, with gusts as high as 32 mph. Chance of precipitation is 40%. Little or no snow accumulation expected.",
+   "temperature": 32,
+   "windSpeed": "5 to 16 mph",
+   "shortForecast": "Chance Light Snow then Partly Sunny",
+   "detailedForecast": "A chance of snow before noon. Partly sunny, with a high near 32. Wind chill values as low as 17. West southwest wind 5 to 16 mph, with gusts as high as 26 mph. Chance of precipitation is 40%. Little or no snow accumulation expected.",
    "pop": 44
   },
   {
@@ -47,1782 +47,1782 @@
    "startTime": "2026-12-01T18:00:00-08:00",
    "isDaytime": false,
    "temperature": 20,
-   "windSpeed": "7 to 10 mph",
+   "windSpeed": "7 mph",
    "shortForecast": "Mostly Cloudy",
-   "detailedForecast": "Mostly cloudy, with a low around 20. West southwest wind 7 to 10 mph, with gusts as high as 22 mph.",
-   "pop": 4
+   "detailedForecast": "Mostly cloudy, with a low around 20. West wind around 7 mph.",
+   "pop": 2
   },
   {
    "name": "Wednesday",
    "startTime": "2026-12-02T06:00:00-08:00",
    "isDaytime": true,
-   "temperature": 32,
-   "windSpeed": "0 to 7 mph",
+   "temperature": 33,
+   "windSpeed": "2 to 6 mph",
    "shortForecast": "Partly Sunny",
-   "detailedForecast": "Partly sunny, with a high near 32.",
-   "pop": 9
+   "detailedForecast": "Partly sunny, with a high near 33.",
+   "pop": 1
   },
   {
    "name": "Wednesday Night",
    "startTime": "2026-12-02T18:00:00-08:00",
    "isDaytime": false,
    "temperature": 26,
-   "windSpeed": "0 to 7 mph",
-   "shortForecast": "Light Snow Likely",
-   "detailedForecast": "Snow likely after 10pm. Mostly cloudy, with a low around 26. Little or no snow accumulation expected.",
-   "pop": 55
+   "windSpeed": "7 mph",
+   "shortForecast": "Mostly Cloudy then Chance Light Snow",
+   "detailedForecast": "A chance of snow after 4am. Mostly cloudy, with a low around 26.",
+   "pop": 32
   },
   {
    "name": "Thursday",
    "startTime": "2026-12-03T06:00:00-08:00",
    "isDaytime": true,
    "temperature": 32,
-   "windSpeed": "0 to 6 mph",
+   "windSpeed": "1 to 6 mph",
    "shortForecast": "Light Snow Likely",
    "detailedForecast": "Snow likely. Mostly cloudy, with a high near 32. New snow accumulation of less than half an inch possible.",
-   "pop": 62
+   "pop": 63
   },
   {
    "name": "Thursday Night",
    "startTime": "2026-12-03T18:00:00-08:00",
    "isDaytime": false,
-   "temperature": 26,
-   "windSpeed": "2 to 12 mph",
+   "temperature": 27,
+   "windSpeed": "2 to 9 mph",
    "shortForecast": "Chance Light Snow",
-   "detailedForecast": "A chance of snow. Mostly cloudy, with a low around 26. Little or no snow accumulation expected.",
-   "pop": 30
+   "detailedForecast": "A chance of snow. Mostly cloudy, with a low around 27. New snow accumulation of less than half an inch possible.",
+   "pop": 39
   },
   {
    "name": "Friday",
    "startTime": "2026-12-04T06:00:00-08:00",
    "isDaytime": true,
    "temperature": 32,
-   "windSpeed": "3 to 12 mph",
-   "shortForecast": "Slight Chance Light Snow",
-   "detailedForecast": "A slight chance of snow. Partly sunny, with a high near 32.",
-   "pop": 15
+   "windSpeed": "2 to 9 mph",
+   "shortForecast": "Slight Chance Light Snow then Partly Sunny",
+   "detailedForecast": "A slight chance of snow before 10am. Partly sunny, with a high near 32.",
+   "pop": 16
   },
   {
    "name": "Friday Night",
    "startTime": "2026-12-04T18:00:00-08:00",
    "isDaytime": false,
    "temperature": 25,
-   "windSpeed": "3 to 8 mph",
-   "shortForecast": "Slight Chance Light Snow then Partly Cloudy",
-   "detailedForecast": "A slight chance of snow before 10pm. Partly cloudy, with a low around 25.",
-   "pop": 15
+   "windSpeed": "3 to 7 mph",
+   "shortForecast": "Partly Cloudy",
+   "detailedForecast": "Partly cloudy, with a low around 25.",
+   "pop": 11
   },
   {
    "name": "Saturday",
    "startTime": "2026-12-05T06:00:00-08:00",
    "isDaytime": true,
-   "temperature": 32,
-   "windSpeed": "1 to 8 mph",
-   "shortForecast": "Mostly Sunny then Slight Chance Light Snow",
-   "detailedForecast": "A slight chance of snow after 4pm. Mostly sunny, with a high near 32.",
-   "pop": 20
+   "temperature": 33,
+   "windSpeed": "1 to 7 mph",
+   "shortForecast": "Partly Sunny then Slight Chance Light Snow",
+   "detailedForecast": "A slight chance of snow after 4pm. Partly sunny, with a high near 33.",
+   "pop": 15
   },
   {
    "name": "Saturday Night",
    "startTime": "2026-12-05T18:00:00-08:00",
    "isDaytime": false,
-   "temperature": 25,
-   "windSpeed": "1 to 7 mph",
-   "shortForecast": "Slight Chance Light Snow",
-   "detailedForecast": "A slight chance of snow. Mostly cloudy, with a low around 25.",
-   "pop": 21
+   "temperature": 24,
+   "windSpeed": "2 to 9 mph",
+   "shortForecast": "Slight Chance Light Snow then Mostly Cloudy",
+   "detailedForecast": "A slight chance of snow before 10pm. Mostly cloudy, with a low around 24.",
+   "pop": 15
   },
   {
    "name": "Sunday",
    "startTime": "2026-12-06T06:00:00-08:00",
    "isDaytime": true,
-   "temperature": 30,
-   "windSpeed": "2 to 6 mph",
-   "shortForecast": "Slight Chance Light Snow",
-   "detailedForecast": "A slight chance of snow before 5pm. Partly sunny, with a high near 30.",
-   "pop": 18
+   "temperature": 31,
+   "windSpeed": "2 to 9 mph",
+   "shortForecast": "Partly Sunny",
+   "detailedForecast": "Partly sunny, with a high near 31.",
+   "pop": 11
   }
  ],
  "hourly": [
   {
-   "time": "2026-11-30T04:00:00+00:00",
-   "temperature": 32.0,
-   "snowLevel": 6369,
-   "snowfallAmount": 0.067,
-   "quantitativePrecipitation": 0.042,
-   "probabilityOfPrecipitation": 72,
-   "windSpeed": 12.7,
-   "windGust": 26.5
-  },
-  {
-   "time": "2026-11-30T05:00:00+00:00",
-   "temperature": 32.0,
-   "snowLevel": 6369,
-   "snowfallAmount": 0.067,
-   "quantitativePrecipitation": 0.042,
-   "probabilityOfPrecipitation": 55,
-   "windSpeed": 13.8,
-   "windGust": 26.5
-  },
-  {
-   "time": "2026-11-30T06:00:00+00:00",
-   "temperature": 32.0,
-   "snowLevel": 6148,
-   "snowfallAmount": 0.0,
-   "quantitativePrecipitation": 0.005,
-   "probabilityOfPrecipitation": 36,
-   "windSpeed": 13.8,
-   "windGust": 26.5
-  },
-  {
-   "time": "2026-11-30T07:00:00+00:00",
-   "temperature": 32.0,
-   "snowLevel": 6148,
-   "snowfallAmount": 0.0,
-   "quantitativePrecipitation": 0.005,
-   "probabilityOfPrecipitation": 45,
-   "windSpeed": 13.8,
-   "windGust": 26.5
-  },
-  {
-   "time": "2026-11-30T08:00:00+00:00",
-   "temperature": 32.0,
-   "snowLevel": 6148,
-   "snowfallAmount": 0.0,
-   "quantitativePrecipitation": 0.005,
-   "probabilityOfPrecipitation": 63,
-   "windSpeed": 13.8,
-   "windGust": 26.5
-  },
-  {
-   "time": "2026-11-30T09:00:00+00:00",
-   "temperature": 32.0,
-   "snowLevel": 5859,
-   "snowfallAmount": 0.0,
-   "quantitativePrecipitation": 0.005,
-   "probabilityOfPrecipitation": 27,
-   "windSpeed": 13.8,
-   "windGust": 26.5
-  },
-  {
-   "time": "2026-11-30T10:00:00+00:00",
-   "temperature": 32.0,
-   "snowLevel": 5859,
-   "snowfallAmount": 0.0,
-   "quantitativePrecipitation": 0.005,
-   "probabilityOfPrecipitation": 17,
-   "windSpeed": 15.0,
-   "windGust": 28.8
-  },
-  {
-   "time": "2026-11-30T11:00:00+00:00",
-   "temperature": 32.0,
-   "snowLevel": 5859,
-   "snowfallAmount": 0.0,
-   "quantitativePrecipitation": 0.005,
-   "probabilityOfPrecipitation": 23,
-   "windSpeed": 16.1,
-   "windGust": 29.9
-  },
-  {
-   "time": "2026-11-30T12:00:00+00:00",
-   "temperature": 31.0,
-   "snowLevel": 5565,
-   "snowfallAmount": 0.233,
-   "quantitativePrecipitation": 0.05,
-   "probabilityOfPrecipitation": 41,
-   "windSpeed": 17.3,
-   "windGust": 32.2
-  },
-  {
    "time": "2026-11-30T13:00:00+00:00",
    "temperature": 32.0,
-   "snowLevel": 5565,
-   "snowfallAmount": 0.233,
-   "quantitativePrecipitation": 0.05,
-   "probabilityOfPrecipitation": 79,
-   "windSpeed": 18.4,
-   "windGust": 35.7
+   "snowLevel": 5570,
+   "snowfallAmount": 0.3,
+   "quantitativePrecipitation": 0.06,
+   "probabilityOfPrecipitation": 54,
+   "windSpeed": 23.0,
+   "windGust": 39.1
   },
   {
    "time": "2026-11-30T14:00:00+00:00",
    "temperature": 32.0,
-   "snowLevel": 5565,
-   "snowfallAmount": 0.233,
-   "quantitativePrecipitation": 0.05,
-   "probabilityOfPrecipitation": 89,
-   "windSpeed": 19.6,
-   "windGust": 38.0
+   "snowLevel": 5570,
+   "snowfallAmount": 0.3,
+   "quantitativePrecipitation": 0.06,
+   "probabilityOfPrecipitation": 84,
+   "windSpeed": 24.2,
+   "windGust": 41.4
   },
   {
    "time": "2026-11-30T15:00:00+00:00",
    "temperature": 32.0,
-   "snowLevel": 5229,
-   "snowfallAmount": 0.233,
-   "quantitativePrecipitation": 0.05,
-   "probabilityOfPrecipitation": 83,
-   "windSpeed": 20.7,
+   "snowLevel": 5019,
+   "snowfallAmount": 0.3,
+   "quantitativePrecipitation": 0.06,
+   "probabilityOfPrecipitation": 88,
+   "windSpeed": 24.2,
    "windGust": 41.4
   },
   {
    "time": "2026-11-30T16:00:00+00:00",
    "temperature": 32.0,
-   "snowLevel": 5229,
-   "snowfallAmount": 0.233,
-   "quantitativePrecipitation": 0.05,
-   "probabilityOfPrecipitation": 94,
-   "windSpeed": 21.9,
-   "windGust": 40.3
+   "snowLevel": 5019,
+   "snowfallAmount": 0.3,
+   "quantitativePrecipitation": 0.06,
+   "probabilityOfPrecipitation": 97,
+   "windSpeed": 25.3,
+   "windGust": 41.4
   },
   {
    "time": "2026-11-30T17:00:00+00:00",
    "temperature": 31.0,
-   "snowLevel": 5229,
-   "snowfallAmount": 0.233,
-   "quantitativePrecipitation": 0.05,
-   "probabilityOfPrecipitation": 86,
-   "windSpeed": 18.4,
-   "windGust": 36.8
+   "snowLevel": 5019,
+   "snowfallAmount": 0.3,
+   "quantitativePrecipitation": 0.06,
+   "probabilityOfPrecipitation": 98,
+   "windSpeed": 24.2,
+   "windGust": 40.3
   },
   {
    "time": "2026-11-30T18:00:00+00:00",
    "temperature": 31.0,
-   "snowLevel": 5276,
-   "snowfallAmount": 0.45,
-   "quantitativePrecipitation": 0.082,
-   "probabilityOfPrecipitation": 85,
-   "windSpeed": 15.0,
-   "windGust": 32.2
+   "snowLevel": 5281,
+   "snowfallAmount": 0.517,
+   "quantitativePrecipitation": 0.095,
+   "probabilityOfPrecipitation": 78,
+   "windSpeed": 23.0,
+   "windGust": 39.1
   },
   {
    "time": "2026-11-30T19:00:00+00:00",
-   "temperature": 32.0,
-   "snowLevel": 5276,
-   "snowfallAmount": 0.45,
-   "quantitativePrecipitation": 0.082,
-   "probabilityOfPrecipitation": 89,
-   "windSpeed": 15.0,
-   "windGust": 31.1
+   "temperature": 31.0,
+   "snowLevel": 5281,
+   "snowfallAmount": 0.517,
+   "quantitativePrecipitation": 0.095,
+   "probabilityOfPrecipitation": 76,
+   "windSpeed": 20.7,
+   "windGust": 38.0
   },
   {
    "time": "2026-11-30T20:00:00+00:00",
    "temperature": 32.0,
-   "snowLevel": 5276,
-   "snowfallAmount": 0.45,
-   "quantitativePrecipitation": 0.082,
-   "probabilityOfPrecipitation": 85,
-   "windSpeed": 12.7,
-   "windGust": 28.8
+   "snowLevel": 5281,
+   "snowfallAmount": 0.517,
+   "quantitativePrecipitation": 0.095,
+   "probabilityOfPrecipitation": 92,
+   "windSpeed": 19.6,
+   "windGust": 35.7
   },
   {
    "time": "2026-11-30T21:00:00+00:00",
    "temperature": 32.0,
-   "snowLevel": 5386,
-   "snowfallAmount": 0.45,
-   "quantitativePrecipitation": 0.082,
-   "probabilityOfPrecipitation": 97,
-   "windSpeed": 11.5,
-   "windGust": 26.5
+   "snowLevel": 5413,
+   "snowfallAmount": 0.517,
+   "quantitativePrecipitation": 0.095,
+   "probabilityOfPrecipitation": 98,
+   "windSpeed": 17.3,
+   "windGust": 32.2
   },
   {
    "time": "2026-11-30T22:00:00+00:00",
    "temperature": 33.0,
-   "snowLevel": 5386,
-   "snowfallAmount": 0.45,
-   "quantitativePrecipitation": 0.082,
-   "probabilityOfPrecipitation": 91,
-   "windSpeed": 10.4,
-   "windGust": 27.6
+   "snowLevel": 5413,
+   "snowfallAmount": 0.517,
+   "quantitativePrecipitation": 0.095,
+   "probabilityOfPrecipitation": 86,
+   "windSpeed": 18.4,
+   "windGust": 34.5
   },
   {
    "time": "2026-11-30T23:00:00+00:00",
    "temperature": 32.0,
-   "snowLevel": 5386,
-   "snowfallAmount": 0.45,
-   "quantitativePrecipitation": 0.082,
-   "probabilityOfPrecipitation": 92,
-   "windSpeed": 11.5,
-   "windGust": 28.8
+   "snowLevel": 5413,
+   "snowfallAmount": 0.517,
+   "quantitativePrecipitation": 0.095,
+   "probabilityOfPrecipitation": 87,
+   "windSpeed": 18.4,
+   "windGust": 34.5
   },
   {
    "time": "2026-12-01T00:00:00+00:00",
-   "temperature": 31.0,
+   "temperature": 32.0,
    "snowLevel": 5276,
-   "snowfallAmount": 0.25,
-   "quantitativePrecipitation": 0.033,
-   "probabilityOfPrecipitation": 83,
-   "windSpeed": 12.7,
-   "windGust": 34.5
+   "snowfallAmount": 0.417,
+   "quantitativePrecipitation": 0.06,
+   "probabilityOfPrecipitation": 89,
+   "windSpeed": 18.4,
+   "windGust": 35.7
   },
   {
    "time": "2026-12-01T01:00:00+00:00",
    "temperature": 32.0,
    "snowLevel": 5276,
-   "snowfallAmount": 0.25,
-   "quantitativePrecipitation": 0.033,
-   "probabilityOfPrecipitation": 79,
-   "windSpeed": 12.7,
-   "windGust": 34.5
+   "snowfallAmount": 0.417,
+   "quantitativePrecipitation": 0.06,
+   "probabilityOfPrecipitation": 92,
+   "windSpeed": 19.6,
+   "windGust": 36.8
   },
   {
    "time": "2026-12-01T02:00:00+00:00",
-   "temperature": 32.0,
+   "temperature": 33.0,
    "snowLevel": 5276,
-   "snowfallAmount": 0.25,
-   "quantitativePrecipitation": 0.033,
-   "probabilityOfPrecipitation": 97,
-   "windSpeed": 12.7,
-   "windGust": 34.5
+   "snowfallAmount": 0.417,
+   "quantitativePrecipitation": 0.06,
+   "probabilityOfPrecipitation": 82,
+   "windSpeed": 20.7,
+   "windGust": 40.3
   },
   {
    "time": "2026-12-01T03:00:00+00:00",
-   "temperature": 32.0,
-   "snowLevel": 4966,
-   "snowfallAmount": 0.25,
-   "quantitativePrecipitation": 0.033,
-   "probabilityOfPrecipitation": 95,
-   "windSpeed": 17.3,
-   "windGust": 38.0
+   "temperature": 33.0,
+   "snowLevel": 4856,
+   "snowfallAmount": 0.417,
+   "quantitativePrecipitation": 0.06,
+   "probabilityOfPrecipitation": 76,
+   "windSpeed": 20.7,
+   "windGust": 40.3
   },
   {
    "time": "2026-12-01T04:00:00+00:00",
-   "temperature": 32.0,
-   "snowLevel": 4966,
-   "snowfallAmount": 0.25,
-   "quantitativePrecipitation": 0.033,
-   "probabilityOfPrecipitation": 85,
-   "windSpeed": 17.3,
-   "windGust": 38.0
+   "temperature": 33.0,
+   "snowLevel": 4856,
+   "snowfallAmount": 0.417,
+   "quantitativePrecipitation": 0.06,
+   "probabilityOfPrecipitation": 70,
+   "windSpeed": 21.9,
+   "windGust": 41.4
   },
   {
    "time": "2026-12-01T05:00:00+00:00",
-   "temperature": 32.0,
-   "snowLevel": 4966,
-   "snowfallAmount": 0.25,
-   "quantitativePrecipitation": 0.033,
-   "probabilityOfPrecipitation": 88,
-   "windSpeed": 17.3,
-   "windGust": 38.0
+   "temperature": 33.0,
+   "snowLevel": 4856,
+   "snowfallAmount": 0.417,
+   "quantitativePrecipitation": 0.06,
+   "probabilityOfPrecipitation": 68,
+   "windSpeed": 21.9,
+   "windGust": 41.4
   },
   {
    "time": "2026-12-01T06:00:00+00:00",
-   "temperature": 32.0,
-   "snowLevel": 4646,
-   "snowfallAmount": 0.05,
-   "quantitativePrecipitation": 0.005,
-   "probabilityOfPrecipitation": 74,
-   "windSpeed": 17.3,
-   "windGust": 36.8
+   "temperature": 33.0,
+   "snowLevel": 4619,
+   "snowfallAmount": 0.067,
+   "quantitativePrecipitation": 0.008,
+   "probabilityOfPrecipitation": 76,
+   "windSpeed": 19.6,
+   "windGust": 33.4
   },
   {
    "time": "2026-12-01T07:00:00+00:00",
-   "temperature": 32.0,
-   "snowLevel": 4646,
-   "snowfallAmount": 0.05,
-   "quantitativePrecipitation": 0.005,
-   "probabilityOfPrecipitation": 62,
-   "windSpeed": 17.3,
-   "windGust": 36.8
+   "temperature": 33.0,
+   "snowLevel": 4619,
+   "snowfallAmount": 0.067,
+   "quantitativePrecipitation": 0.008,
+   "probabilityOfPrecipitation": 70,
+   "windSpeed": 19.6,
+   "windGust": 32.2
   },
   {
    "time": "2026-12-01T08:00:00+00:00",
    "temperature": 32.0,
-   "snowLevel": 4646,
-   "snowfallAmount": 0.05,
-   "quantitativePrecipitation": 0.005,
-   "probabilityOfPrecipitation": 49,
-   "windSpeed": 17.3,
-   "windGust": 36.8
+   "snowLevel": 4619,
+   "snowfallAmount": 0.067,
+   "quantitativePrecipitation": 0.008,
+   "probabilityOfPrecipitation": 66,
+   "windSpeed": 18.4,
+   "windGust": 31.1
   },
   {
    "time": "2026-12-01T09:00:00+00:00",
-   "temperature": 31.0,
-   "snowLevel": 4278,
-   "snowfallAmount": 0.05,
-   "quantitativePrecipitation": 0.005,
-   "probabilityOfPrecipitation": 49,
-   "windSpeed": 16.1,
-   "windGust": 35.7
+   "temperature": 32.0,
+   "snowLevel": 4331,
+   "snowfallAmount": 0.067,
+   "quantitativePrecipitation": 0.008,
+   "probabilityOfPrecipitation": 55,
+   "windSpeed": 18.4,
+   "windGust": 29.9
   },
   {
    "time": "2026-12-01T10:00:00+00:00",
-   "temperature": 31.0,
-   "snowLevel": 4278,
-   "snowfallAmount": 0.05,
-   "quantitativePrecipitation": 0.005,
-   "probabilityOfPrecipitation": 45,
-   "windSpeed": 16.1,
-   "windGust": 35.7
+   "temperature": 32.0,
+   "snowLevel": 4331,
+   "snowfallAmount": 0.067,
+   "quantitativePrecipitation": 0.008,
+   "probabilityOfPrecipitation": 48,
+   "windSpeed": 18.4,
+   "windGust": 29.9
   },
   {
    "time": "2026-12-01T11:00:00+00:00",
-   "temperature": 31.0,
-   "snowLevel": 4278,
-   "snowfallAmount": 0.05,
-   "quantitativePrecipitation": 0.005,
-   "probabilityOfPrecipitation": 45,
-   "windSpeed": 16.1,
-   "windGust": 35.7
+   "temperature": 32.0,
+   "snowLevel": 4331,
+   "snowfallAmount": 0.067,
+   "quantitativePrecipitation": 0.008,
+   "probabilityOfPrecipitation": 40,
+   "windSpeed": 17.3,
+   "windGust": 28.8
   },
   {
    "time": "2026-12-01T12:00:00+00:00",
-   "temperature": 31.0,
-   "snowLevel": 3937,
+   "temperature": 32.0,
+   "snowLevel": 4022,
    "snowfallAmount": 0.017,
    "quantitativePrecipitation": 0.002,
-   "probabilityOfPrecipitation": 44,
-   "windSpeed": 15.0,
-   "windGust": 32.2
+   "probabilityOfPrecipitation": 45,
+   "windSpeed": 16.1,
+   "windGust": 28.8
   },
   {
    "time": "2026-12-01T13:00:00+00:00",
-   "temperature": 31.0,
-   "snowLevel": 3937,
+   "temperature": 32.0,
+   "snowLevel": 4022,
    "snowfallAmount": 0.017,
    "quantitativePrecipitation": 0.002,
-   "probabilityOfPrecipitation": 44,
-   "windSpeed": 15.0,
-   "windGust": 32.2
+   "probabilityOfPrecipitation": 45,
+   "windSpeed": 16.1,
+   "windGust": 27.6
   },
   {
    "time": "2026-12-01T14:00:00+00:00",
+   "temperature": 31.0,
+   "snowLevel": 4022,
+   "snowfallAmount": 0.017,
+   "quantitativePrecipitation": 0.002,
+   "probabilityOfPrecipitation": 39,
+   "windSpeed": 16.1,
+   "windGust": 26.5
+  },
+  {
+   "time": "2026-12-01T15:00:00+00:00",
    "temperature": 30.0,
-   "snowLevel": 3937,
+   "snowLevel": 3628,
    "snowfallAmount": 0.017,
    "quantitativePrecipitation": 0.002,
    "probabilityOfPrecipitation": 44,
    "windSpeed": 15.0,
-   "windGust": 32.2
-  },
-  {
-   "time": "2026-12-01T15:00:00+00:00",
-   "temperature": 29.0,
-   "snowLevel": 3648,
-   "snowfallAmount": 0.017,
-   "quantitativePrecipitation": 0.002,
-   "probabilityOfPrecipitation": 44,
-   "windSpeed": 13.8,
-   "windGust": 29.9
+   "windGust": 24.2
   },
   {
    "time": "2026-12-01T16:00:00+00:00",
-   "temperature": 29.0,
-   "snowLevel": 3648,
+   "temperature": 30.0,
+   "snowLevel": 3628,
    "snowfallAmount": 0.017,
    "quantitativePrecipitation": 0.002,
-   "probabilityOfPrecipitation": 44,
-   "windSpeed": 13.8,
-   "windGust": 29.9
+   "probabilityOfPrecipitation": 43,
+   "windSpeed": 15.0,
+   "windGust": 24.2
   },
   {
    "time": "2026-12-01T17:00:00+00:00",
-   "temperature": 29.0,
-   "snowLevel": 3648,
+   "temperature": 30.0,
+   "snowLevel": 3628,
    "snowfallAmount": 0.017,
    "quantitativePrecipitation": 0.002,
-   "probabilityOfPrecipitation": 44,
+   "probabilityOfPrecipitation": 39,
    "windSpeed": 13.8,
-   "windGust": 29.9
+   "windGust": 23.0
   },
   {
    "time": "2026-12-01T18:00:00+00:00",
-   "temperature": 29.0,
-   "snowLevel": 3701,
+   "temperature": 30.0,
+   "snowLevel": 3753,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 18,
-   "windSpeed": 10.4,
-   "windGust": 23.0
+   "probabilityOfPrecipitation": 20,
+   "windSpeed": 6.9,
+   "windGust": 20.7
   },
   {
    "time": "2026-12-01T19:00:00+00:00",
-   "temperature": 29.0,
-   "snowLevel": 3701,
+   "temperature": 30.0,
+   "snowLevel": 3753,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 18,
-   "windSpeed": 10.4,
-   "windGust": 23.0
+   "probabilityOfPrecipitation": 15,
+   "windSpeed": 6.9,
+   "windGust": 20.7
   },
   {
    "time": "2026-12-01T20:00:00+00:00",
    "temperature": 30.0,
-   "snowLevel": 3701,
+   "snowLevel": 3753,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 18,
-   "windSpeed": 10.4,
-   "windGust": 23.0
+   "probabilityOfPrecipitation": 13,
+   "windSpeed": 6.9,
+   "windGust": 20.7
   },
   {
    "time": "2026-12-01T21:00:00+00:00",
-   "temperature": 30.0,
-   "snowLevel": 3832,
+   "temperature": 31.0,
+   "snowLevel": 3747,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 18,
-   "windSpeed": 10.4,
-   "windGust": 21.9
+   "probabilityOfPrecipitation": 10,
+   "windSpeed": 5.8,
+   "windGust": 18.4
   },
   {
    "time": "2026-12-01T22:00:00+00:00",
    "temperature": 30.0,
-   "snowLevel": 3832,
+   "snowLevel": 3747,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 18,
-   "windSpeed": 10.4,
-   "windGust": 21.9
+   "probabilityOfPrecipitation": 5,
+   "windSpeed": 5.8,
+   "windGust": 18.4
   },
   {
    "time": "2026-12-01T23:00:00+00:00",
    "temperature": 29.0,
-   "snowLevel": 3832,
+   "snowLevel": 3747,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 18,
-   "windSpeed": 10.4,
-   "windGust": 21.9
+   "probabilityOfPrecipitation": 7,
+   "windSpeed": 5.8,
+   "windGust": 18.4
   },
   {
    "time": "2026-12-02T00:00:00+00:00",
    "temperature": 28.0,
-   "snowLevel": 3511,
+   "snowLevel": 3333,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 4,
-   "windSpeed": 8.1,
-   "windGust": 17.3
+   "probabilityOfPrecipitation": 2,
+   "windSpeed": 4.6,
+   "windGust": 16.1
   },
   {
    "time": "2026-12-02T01:00:00+00:00",
-   "temperature": 27.0,
-   "snowLevel": 3511,
+   "temperature": 26.0,
+   "snowLevel": 3333,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 4,
-   "windSpeed": 8.1,
-   "windGust": 17.3
+   "probabilityOfPrecipitation": 2,
+   "windSpeed": 4.6,
+   "windGust": 16.1
   },
   {
    "time": "2026-12-02T02:00:00+00:00",
-   "temperature": 26.0,
-   "snowLevel": 3511,
+   "temperature": 25.0,
+   "snowLevel": 3333,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 4,
-   "windSpeed": 8.1,
-   "windGust": 17.3
+   "probabilityOfPrecipitation": 2,
+   "windSpeed": 4.6,
+   "windGust": 16.1
   },
   {
    "time": "2026-12-02T03:00:00+00:00",
    "temperature": 25.0,
-   "snowLevel": 2703,
+   "snowLevel": 2604,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 4,
-   "windSpeed": 10.4,
-   "windGust": 21.9
+   "probabilityOfPrecipitation": 2,
+   "windSpeed": 5.8,
+   "windGust": 17.3
   },
   {
    "time": "2026-12-02T04:00:00+00:00",
    "temperature": 25.0,
-   "snowLevel": 2703,
+   "snowLevel": 2604,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 4,
-   "windSpeed": 10.4,
-   "windGust": 21.9
+   "probabilityOfPrecipitation": 2,
+   "windSpeed": 5.8,
+   "windGust": 17.3
   },
   {
    "time": "2026-12-02T05:00:00+00:00",
    "temperature": 24.0,
-   "snowLevel": 2703,
+   "snowLevel": 2604,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 4,
-   "windSpeed": 10.4,
-   "windGust": 21.9
+   "probabilityOfPrecipitation": 2,
+   "windSpeed": 5.8,
+   "windGust": 17.3
   },
   {
    "time": "2026-12-02T06:00:00+00:00",
    "temperature": 24.0,
-   "snowLevel": 2237,
+   "snowLevel": 2184,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
    "probabilityOfPrecipitation": 0,
-   "windSpeed": 9.2,
-   "windGust": 19.6
+   "windSpeed": 6.9,
+   "windGust": 16.1
   },
   {
    "time": "2026-12-02T07:00:00+00:00",
    "temperature": 23.0,
-   "snowLevel": 2237,
+   "snowLevel": 2184,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
    "probabilityOfPrecipitation": 0,
-   "windSpeed": 9.2,
-   "windGust": 19.6
+   "windSpeed": 6.9,
+   "windGust": 16.1
   },
   {
    "time": "2026-12-02T08:00:00+00:00",
    "temperature": 23.0,
-   "snowLevel": 2237,
+   "snowLevel": 2184,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
    "probabilityOfPrecipitation": 0,
-   "windSpeed": 9.2,
-   "windGust": 19.6
+   "windSpeed": 6.9,
+   "windGust": 16.1
   },
   {
    "time": "2026-12-02T09:00:00+00:00",
    "temperature": 22.0,
-   "snowLevel": 1922,
+   "snowLevel": 1554,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
    "probabilityOfPrecipitation": 0,
-   "windSpeed": 9.2,
-   "windGust": 17.3
+   "windSpeed": 6.9,
+   "windGust": 13.8
   },
   {
    "time": "2026-12-02T10:00:00+00:00",
    "temperature": 22.0,
-   "snowLevel": 1922,
-   "snowfallAmount": 0.0,
-   "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 0,
-   "windSpeed": 9.2,
-   "windGust": 17.3
-  },
-  {
-   "time": "2026-12-02T11:00:00+00:00",
-   "temperature": 22.0,
-   "snowLevel": 1922,
-   "snowfallAmount": 0.0,
-   "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 0,
-   "windSpeed": 9.2,
-   "windGust": 17.3
-  },
-  {
-   "time": "2026-12-02T12:00:00+00:00",
-   "temperature": 22.0,
-   "snowLevel": 1782,
+   "snowLevel": 1554,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
    "probabilityOfPrecipitation": 0,
    "windSpeed": 6.9,
    "windGust": 13.8
+  },
+  {
+   "time": "2026-12-02T11:00:00+00:00",
+   "temperature": 21.0,
+   "snowLevel": 1554,
+   "snowfallAmount": 0.0,
+   "quantitativePrecipitation": 0.0,
+   "probabilityOfPrecipitation": 0,
+   "windSpeed": 6.9,
+   "windGust": 13.8
+  },
+  {
+   "time": "2026-12-02T12:00:00+00:00",
+   "temperature": 21.0,
+   "snowLevel": 1513,
+   "snowfallAmount": 0.0,
+   "quantitativePrecipitation": 0.0,
+   "probabilityOfPrecipitation": 0,
+   "windSpeed": 5.8,
+   "windGust": 10.4
   },
   {
    "time": "2026-12-02T13:00:00+00:00",
    "temperature": 21.0,
-   "snowLevel": 1782,
+   "snowLevel": 1513,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
    "probabilityOfPrecipitation": 0,
-   "windSpeed": 6.9,
-   "windGust": 13.8
+   "windSpeed": 5.8,
+   "windGust": 10.4
   },
   {
    "time": "2026-12-02T14:00:00+00:00",
-   "temperature": 21.0,
-   "snowLevel": 1782,
+   "temperature": 20.0,
+   "snowLevel": 1513,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
    "probabilityOfPrecipitation": 0,
-   "windSpeed": 6.9,
-   "windGust": 13.8
+   "windSpeed": 5.8,
+   "windGust": 10.4
   },
   {
    "time": "2026-12-02T15:00:00+00:00",
    "temperature": 21.0,
-   "snowLevel": 1922,
+   "snowLevel": 1429,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
    "probabilityOfPrecipitation": 0,
-   "windSpeed": 4.6,
-   "windGust": 10.4
+   "windSpeed": 2.3,
+   "windGust": 9.2
   },
   {
    "time": "2026-12-02T16:00:00+00:00",
    "temperature": 23.0,
-   "snowLevel": 1922,
+   "snowLevel": 1429,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
    "probabilityOfPrecipitation": 0,
-   "windSpeed": 4.6,
-   "windGust": 10.4
+   "windSpeed": 2.3,
+   "windGust": 9.2
   },
   {
    "time": "2026-12-02T17:00:00+00:00",
    "temperature": 25.0,
-   "snowLevel": 1922,
+   "snowLevel": 1429,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
    "probabilityOfPrecipitation": 0,
-   "windSpeed": 4.6,
-   "windGust": 10.4
+   "windSpeed": 2.3,
+   "windGust": 9.2
   },
   {
    "time": "2026-12-02T18:00:00+00:00",
    "temperature": 28.0,
-   "snowLevel": 2447,
+   "snowLevel": 1922,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
    "probabilityOfPrecipitation": 0,
-   "windSpeed": 0.0,
-   "windGust": 2.3
+   "windSpeed": 3.5,
+   "windGust": 3.5
   },
   {
    "time": "2026-12-02T19:00:00+00:00",
    "temperature": 30.0,
-   "snowLevel": 2447,
+   "snowLevel": 1922,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
    "probabilityOfPrecipitation": 0,
-   "windSpeed": 0.0,
-   "windGust": 2.3
+   "windSpeed": 3.5,
+   "windGust": 3.5
   },
   {
    "time": "2026-12-02T20:00:00+00:00",
-   "temperature": 31.0,
-   "snowLevel": 2447,
+   "temperature": 32.0,
+   "snowLevel": 1922,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
    "probabilityOfPrecipitation": 0,
-   "windSpeed": 0.0,
-   "windGust": 2.3
+   "windSpeed": 3.5,
+   "windGust": 3.5
   },
   {
    "time": "2026-12-02T21:00:00+00:00",
-   "temperature": 32.0,
-   "snowLevel": 3806,
+   "temperature": 33.0,
+   "snowLevel": 3333,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
    "probabilityOfPrecipitation": 0,
-   "windSpeed": 0.0,
-   "windGust": 2.3
+   "windSpeed": 3.5,
+   "windGust": 3.5
   },
   {
    "time": "2026-12-02T22:00:00+00:00",
-   "temperature": 32.0,
-   "snowLevel": 3806,
+   "temperature": 33.0,
+   "snowLevel": 3333,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
    "probabilityOfPrecipitation": 0,
-   "windSpeed": 0.0,
-   "windGust": 2.3
+   "windSpeed": 3.5,
+   "windGust": 3.5
   },
   {
    "time": "2026-12-02T23:00:00+00:00",
    "temperature": 31.0,
-   "snowLevel": 3806,
+   "snowLevel": 3333,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
    "probabilityOfPrecipitation": 0,
-   "windSpeed": 0.0,
-   "windGust": 2.3
+   "windSpeed": 3.5,
+   "windGust": 3.5
   },
   {
    "time": "2026-12-03T00:00:00+00:00",
    "temperature": 30.0,
-   "snowLevel": 3990,
+   "snowLevel": 3543,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 9,
-   "windSpeed": 0.0,
-   "windGust": 2.3
+   "probabilityOfPrecipitation": 1,
+   "windSpeed": 4.6,
+   "windGust": 4.6
   },
   {
    "time": "2026-12-03T01:00:00+00:00",
    "temperature": 29.0,
-   "snowLevel": 3990,
+   "snowLevel": 3543,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 9,
-   "windSpeed": 0.0,
-   "windGust": 2.3
+   "probabilityOfPrecipitation": 1,
+   "windSpeed": 4.6,
+   "windGust": 4.6
   },
   {
    "time": "2026-12-03T02:00:00+00:00",
    "temperature": 28.0,
-   "snowLevel": 3990,
+   "snowLevel": 3543,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 9,
-   "windSpeed": 0.0,
-   "windGust": 2.3
+   "probabilityOfPrecipitation": 1,
+   "windSpeed": 4.6,
+   "windGust": 4.6
   },
   {
    "time": "2026-12-03T03:00:00+00:00",
    "temperature": 27.0,
-   "snowLevel": 3701,
+   "snowLevel": 2908,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 9,
-   "windSpeed": 5.8,
-   "windGust": 11.5
+   "probabilityOfPrecipitation": 1,
+   "windSpeed": 6.9,
+   "windGust": 10.4
   },
   {
    "time": "2026-12-03T04:00:00+00:00",
    "temperature": 27.0,
-   "snowLevel": 3701,
+   "snowLevel": 2908,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 9,
-   "windSpeed": 5.8,
-   "windGust": 11.5
+   "probabilityOfPrecipitation": 1,
+   "windSpeed": 6.9,
+   "windGust": 10.4
   },
   {
    "time": "2026-12-03T05:00:00+00:00",
    "temperature": 27.0,
-   "snowLevel": 3701,
+   "snowLevel": 2908,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 9,
-   "windSpeed": 5.8,
-   "windGust": 11.5
+   "probabilityOfPrecipitation": 1,
+   "windSpeed": 6.9,
+   "windGust": 10.4
   },
   {
    "time": "2026-12-03T06:00:00+00:00",
    "temperature": 27.0,
-   "snowLevel": 3551,
+   "snowLevel": 2677,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 30,
-   "windSpeed": 6.9,
-   "windGust": 13.8
+   "probabilityOfPrecipitation": 9,
+   "windSpeed": 5.8,
+   "windGust": 10.4
   },
   {
    "time": "2026-12-03T07:00:00+00:00",
    "temperature": 27.0,
-   "snowLevel": 3551,
+   "snowLevel": 2677,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 30,
-   "windSpeed": 6.9,
-   "windGust": 13.8
+   "probabilityOfPrecipitation": 9,
+   "windSpeed": 5.8,
+   "windGust": 10.4
   },
   {
    "time": "2026-12-03T08:00:00+00:00",
    "temperature": 27.0,
-   "snowLevel": 3551,
+   "snowLevel": 2677,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 30,
-   "windSpeed": 6.9,
-   "windGust": 13.8
+   "probabilityOfPrecipitation": 9,
+   "windSpeed": 5.8,
+   "windGust": 10.4
   },
   {
    "time": "2026-12-03T09:00:00+00:00",
    "temperature": 27.0,
-   "snowLevel": 3708,
+   "snowLevel": 3544,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 30,
+   "probabilityOfPrecipitation": 9,
    "windSpeed": 5.8,
-   "windGust": 13.8
+   "windGust": 10.4
   },
   {
    "time": "2026-12-03T10:00:00+00:00",
-   "temperature": 28.0,
-   "snowLevel": 3708,
+   "temperature": 27.0,
+   "snowLevel": 3544,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 30,
+   "probabilityOfPrecipitation": 9,
    "windSpeed": 5.8,
-   "windGust": 13.8
+   "windGust": 10.4
   },
   {
    "time": "2026-12-03T11:00:00+00:00",
    "temperature": 28.0,
-   "snowLevel": 3708,
+   "snowLevel": 3544,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 30,
+   "probabilityOfPrecipitation": 9,
    "windSpeed": 5.8,
-   "windGust": 13.8
+   "windGust": 10.4
   },
   {
    "time": "2026-12-03T12:00:00+00:00",
-   "temperature": 29.0,
-   "snowLevel": 3813,
-   "snowfallAmount": 0.017,
-   "quantitativePrecipitation": 0.002,
-   "probabilityOfPrecipitation": 55,
+   "temperature": 28.0,
+   "snowLevel": 3654,
+   "snowfallAmount": 0.0,
+   "quantitativePrecipitation": 0.0,
+   "probabilityOfPrecipitation": 32,
    "windSpeed": 5.8,
-   "windGust": 13.8
+   "windGust": 11.5
   },
   {
    "time": "2026-12-03T13:00:00+00:00",
    "temperature": 29.0,
-   "snowLevel": 3813,
-   "snowfallAmount": 0.017,
-   "quantitativePrecipitation": 0.002,
-   "probabilityOfPrecipitation": 55,
+   "snowLevel": 3654,
+   "snowfallAmount": 0.0,
+   "quantitativePrecipitation": 0.0,
+   "probabilityOfPrecipitation": 32,
    "windSpeed": 5.8,
-   "windGust": 13.8
+   "windGust": 11.5
   },
   {
    "time": "2026-12-03T14:00:00+00:00",
-   "temperature": 30.0,
-   "snowLevel": 3813,
-   "snowfallAmount": 0.017,
-   "quantitativePrecipitation": 0.002,
-   "probabilityOfPrecipitation": 55,
+   "temperature": 29.0,
+   "snowLevel": 3654,
+   "snowfallAmount": 0.0,
+   "quantitativePrecipitation": 0.0,
+   "probabilityOfPrecipitation": 32,
    "windSpeed": 5.8,
-   "windGust": 13.8
+   "windGust": 11.5
   },
   {
    "time": "2026-12-03T15:00:00+00:00",
    "temperature": 30.0,
-   "snowLevel": 3996,
-   "snowfallAmount": 0.017,
-   "quantitativePrecipitation": 0.002,
-   "probabilityOfPrecipitation": 55,
+   "snowLevel": 3911,
+   "snowfallAmount": 0.0,
+   "quantitativePrecipitation": 0.0,
+   "probabilityOfPrecipitation": 32,
    "windSpeed": 4.6,
-   "windGust": 11.5
+   "windGust": 10.4
   },
   {
    "time": "2026-12-03T16:00:00+00:00",
    "temperature": 30.0,
-   "snowLevel": 3996,
-   "snowfallAmount": 0.017,
-   "quantitativePrecipitation": 0.002,
-   "probabilityOfPrecipitation": 55,
+   "snowLevel": 3911,
+   "snowfallAmount": 0.0,
+   "quantitativePrecipitation": 0.0,
+   "probabilityOfPrecipitation": 32,
    "windSpeed": 4.6,
-   "windGust": 11.5
+   "windGust": 10.4
   },
   {
    "time": "2026-12-03T17:00:00+00:00",
    "temperature": 30.0,
-   "snowLevel": 3996,
-   "snowfallAmount": 0.017,
-   "quantitativePrecipitation": 0.002,
-   "probabilityOfPrecipitation": 55,
+   "snowLevel": 3911,
+   "snowfallAmount": 0.0,
+   "quantitativePrecipitation": 0.0,
+   "probabilityOfPrecipitation": 32,
    "windSpeed": 4.6,
-   "windGust": 11.5
+   "windGust": 10.4
   },
   {
    "time": "2026-12-03T18:00:00+00:00",
    "temperature": 30.0,
-   "snowLevel": 4227,
-   "snowfallAmount": 0.017,
-   "quantitativePrecipitation": 0.002,
-   "probabilityOfPrecipitation": 62,
+   "snowLevel": 4232,
+   "snowfallAmount": 0.033,
+   "quantitativePrecipitation": 0.003,
+   "probabilityOfPrecipitation": 63,
    "windSpeed": 2.3,
    "windGust": 5.8
   },
   {
    "time": "2026-12-03T19:00:00+00:00",
    "temperature": 31.0,
-   "snowLevel": 4227,
-   "snowfallAmount": 0.017,
-   "quantitativePrecipitation": 0.002,
-   "probabilityOfPrecipitation": 62,
+   "snowLevel": 4232,
+   "snowfallAmount": 0.033,
+   "quantitativePrecipitation": 0.003,
+   "probabilityOfPrecipitation": 63,
    "windSpeed": 2.3,
    "windGust": 5.8
   },
   {
    "time": "2026-12-03T20:00:00+00:00",
-   "temperature": 31.0,
-   "snowLevel": 4227,
-   "snowfallAmount": 0.017,
-   "quantitativePrecipitation": 0.002,
-   "probabilityOfPrecipitation": 62,
+   "temperature": 32.0,
+   "snowLevel": 4232,
+   "snowfallAmount": 0.033,
+   "quantitativePrecipitation": 0.003,
+   "probabilityOfPrecipitation": 63,
    "windSpeed": 2.3,
    "windGust": 5.8
   },
   {
    "time": "2026-12-03T21:00:00+00:00",
    "temperature": 32.0,
-   "snowLevel": 4567,
-   "snowfallAmount": 0.017,
-   "quantitativePrecipitation": 0.002,
-   "probabilityOfPrecipitation": 62,
-   "windSpeed": 0.0,
+   "snowLevel": 4573,
+   "snowfallAmount": 0.033,
+   "quantitativePrecipitation": 0.003,
+   "probabilityOfPrecipitation": 63,
+   "windSpeed": 1.2,
    "windGust": 3.5
   },
   {
    "time": "2026-12-03T22:00:00+00:00",
    "temperature": 32.0,
-   "snowLevel": 4567,
-   "snowfallAmount": 0.017,
-   "quantitativePrecipitation": 0.002,
-   "probabilityOfPrecipitation": 62,
-   "windSpeed": 0.0,
+   "snowLevel": 4573,
+   "snowfallAmount": 0.033,
+   "quantitativePrecipitation": 0.003,
+   "probabilityOfPrecipitation": 63,
+   "windSpeed": 1.2,
    "windGust": 3.5
   },
   {
    "time": "2026-12-03T23:00:00+00:00",
-   "temperature": 32.0,
-   "snowLevel": 4567,
-   "snowfallAmount": 0.017,
-   "quantitativePrecipitation": 0.002,
-   "probabilityOfPrecipitation": 62,
-   "windSpeed": 0.0,
+   "temperature": 31.0,
+   "snowLevel": 4573,
+   "snowfallAmount": 0.033,
+   "quantitativePrecipitation": 0.003,
+   "probabilityOfPrecipitation": 63,
+   "windSpeed": 1.2,
    "windGust": 3.5
   },
   {
    "time": "2026-12-04T00:00:00+00:00",
-   "temperature": 31.0,
-   "snowLevel": 4567,
-   "snowfallAmount": 0.0,
-   "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 30,
+   "temperature": 30.0,
+   "snowLevel": 4561,
+   "snowfallAmount": 0.033,
+   "quantitativePrecipitation": 0.003,
+   "probabilityOfPrecipitation": 39,
    "windSpeed": 2.3,
-   "windGust": 6.9
+   "windGust": 5.8
   },
   {
    "time": "2026-12-04T01:00:00+00:00",
    "temperature": 30.0,
-   "snowLevel": 4567,
-   "snowfallAmount": 0.0,
-   "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 30,
+   "snowLevel": 4561,
+   "snowfallAmount": 0.033,
+   "quantitativePrecipitation": 0.003,
+   "probabilityOfPrecipitation": 39,
    "windSpeed": 2.3,
-   "windGust": 6.9
+   "windGust": 5.8
   },
   {
    "time": "2026-12-04T02:00:00+00:00",
    "temperature": 30.0,
-   "snowLevel": 4567,
-   "snowfallAmount": 0.0,
-   "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 30,
+   "snowLevel": 4561,
+   "snowfallAmount": 0.033,
+   "quantitativePrecipitation": 0.003,
+   "probabilityOfPrecipitation": 39,
    "windSpeed": 2.3,
-   "windGust": 6.9
+   "windGust": 5.8
   },
   {
    "time": "2026-12-04T03:00:00+00:00",
-   "temperature": 29.0,
+   "temperature": 30.0,
    "snowLevel": 4279,
-   "snowfallAmount": 0.0,
-   "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 30,
-   "windSpeed": 5.8,
-   "windGust": 13.8
+   "snowfallAmount": 0.033,
+   "quantitativePrecipitation": 0.003,
+   "probabilityOfPrecipitation": 39,
+   "windSpeed": 6.9,
+   "windGust": 16.1
   },
   {
    "time": "2026-12-04T04:00:00+00:00",
-   "temperature": 29.0,
+   "temperature": 30.0,
    "snowLevel": 4279,
-   "snowfallAmount": 0.0,
-   "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 30,
-   "windSpeed": 5.8,
-   "windGust": 13.8
+   "snowfallAmount": 0.033,
+   "quantitativePrecipitation": 0.003,
+   "probabilityOfPrecipitation": 39,
+   "windSpeed": 6.9,
+   "windGust": 16.1
   },
   {
    "time": "2026-12-04T05:00:00+00:00",
    "temperature": 29.0,
    "snowLevel": 4279,
-   "snowfallAmount": 0.0,
-   "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 30,
-   "windSpeed": 5.8,
-   "windGust": 13.8
+   "snowfallAmount": 0.033,
+   "quantitativePrecipitation": 0.003,
+   "probabilityOfPrecipitation": 39,
+   "windSpeed": 6.9,
+   "windGust": 16.1
   },
   {
    "time": "2026-12-04T06:00:00+00:00",
    "temperature": 29.0,
-   "snowLevel": 3917,
+   "snowLevel": 3964,
    "snowfallAmount": 0.017,
    "quantitativePrecipitation": 0.002,
-   "probabilityOfPrecipitation": 18,
-   "windSpeed": 6.9,
-   "windGust": 17.3
+   "probabilityOfPrecipitation": 21,
+   "windSpeed": 9.2,
+   "windGust": 20.7
   },
   {
    "time": "2026-12-04T07:00:00+00:00",
-   "temperature": 28.0,
-   "snowLevel": 3917,
+   "temperature": 29.0,
+   "snowLevel": 3964,
    "snowfallAmount": 0.017,
    "quantitativePrecipitation": 0.002,
-   "probabilityOfPrecipitation": 18,
-   "windSpeed": 6.9,
-   "windGust": 17.3
+   "probabilityOfPrecipitation": 21,
+   "windSpeed": 9.2,
+   "windGust": 20.7
   },
   {
    "time": "2026-12-04T08:00:00+00:00",
    "temperature": 28.0,
-   "snowLevel": 3917,
+   "snowLevel": 3964,
    "snowfallAmount": 0.017,
    "quantitativePrecipitation": 0.002,
-   "probabilityOfPrecipitation": 18,
-   "windSpeed": 6.9,
-   "windGust": 17.3
+   "probabilityOfPrecipitation": 21,
+   "windSpeed": 9.2,
+   "windGust": 20.7
   },
   {
    "time": "2026-12-04T09:00:00+00:00",
-   "temperature": 27.0,
-   "snowLevel": 3570,
+   "temperature": 28.0,
+   "snowLevel": 3839,
    "snowfallAmount": 0.017,
    "quantitativePrecipitation": 0.002,
-   "probabilityOfPrecipitation": 18,
+   "probabilityOfPrecipitation": 21,
    "windSpeed": 9.2,
-   "windGust": 18.4
+   "windGust": 19.6
   },
   {
    "time": "2026-12-04T10:00:00+00:00",
-   "temperature": 27.0,
-   "snowLevel": 3570,
+   "temperature": 28.0,
+   "snowLevel": 3839,
    "snowfallAmount": 0.017,
    "quantitativePrecipitation": 0.002,
-   "probabilityOfPrecipitation": 18,
+   "probabilityOfPrecipitation": 21,
    "windSpeed": 9.2,
-   "windGust": 18.4
+   "windGust": 19.6
   },
   {
    "time": "2026-12-04T11:00:00+00:00",
-   "temperature": 27.0,
-   "snowLevel": 3570,
+   "temperature": 28.0,
+   "snowLevel": 3839,
    "snowfallAmount": 0.017,
    "quantitativePrecipitation": 0.002,
-   "probabilityOfPrecipitation": 18,
+   "probabilityOfPrecipitation": 21,
    "windSpeed": 9.2,
-   "windGust": 18.4
+   "windGust": 19.6
   },
   {
    "time": "2026-12-04T12:00:00+00:00",
-   "temperature": 27.0,
-   "snowLevel": 3137,
+   "temperature": 28.0,
+   "snowLevel": 3735,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 15,
-   "windSpeed": 11.5,
-   "windGust": 23.0
+   "probabilityOfPrecipitation": 16,
+   "windSpeed": 9.2,
+   "windGust": 20.7
   },
   {
    "time": "2026-12-04T13:00:00+00:00",
-   "temperature": 26.0,
-   "snowLevel": 3137,
+   "temperature": 28.0,
+   "snowLevel": 3735,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 15,
-   "windSpeed": 11.5,
-   "windGust": 23.0
+   "probabilityOfPrecipitation": 16,
+   "windSpeed": 9.2,
+   "windGust": 20.7
   },
   {
    "time": "2026-12-04T14:00:00+00:00",
-   "temperature": 26.0,
-   "snowLevel": 3137,
+   "temperature": 28.0,
+   "snowLevel": 3735,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 15,
-   "windSpeed": 11.5,
-   "windGust": 23.0
+   "probabilityOfPrecipitation": 16,
+   "windSpeed": 9.2,
+   "windGust": 20.7
   },
   {
    "time": "2026-12-04T15:00:00+00:00",
-   "temperature": 26.0,
-   "snowLevel": 2948,
+   "temperature": 28.0,
+   "snowLevel": 3472,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 15,
-   "windSpeed": 10.4,
-   "windGust": 21.9
+   "probabilityOfPrecipitation": 16,
+   "windSpeed": 8.1,
+   "windGust": 18.4
   },
   {
    "time": "2026-12-04T16:00:00+00:00",
-   "temperature": 27.0,
-   "snowLevel": 2948,
+   "temperature": 29.0,
+   "snowLevel": 3472,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 15,
-   "windSpeed": 10.4,
-   "windGust": 21.9
+   "probabilityOfPrecipitation": 16,
+   "windSpeed": 8.1,
+   "windGust": 18.4
   },
   {
    "time": "2026-12-04T17:00:00+00:00",
-   "temperature": 29.0,
-   "snowLevel": 2948,
+   "temperature": 30.0,
+   "snowLevel": 3472,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 15,
-   "windSpeed": 10.4,
-   "windGust": 21.9
+   "probabilityOfPrecipitation": 16,
+   "windSpeed": 8.1,
+   "windGust": 18.4
   },
   {
    "time": "2026-12-04T18:00:00+00:00",
-   "temperature": 30.0,
-   "snowLevel": 3360,
+   "temperature": 31.0,
+   "snowLevel": 3754,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 15,
-   "windSpeed": 4.6,
-   "windGust": 11.5
+   "probabilityOfPrecipitation": 13,
+   "windSpeed": 3.5,
+   "windGust": 10.4
   },
   {
    "time": "2026-12-04T19:00:00+00:00",
-   "temperature": 31.0,
-   "snowLevel": 3360,
+   "temperature": 32.0,
+   "snowLevel": 3754,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 15,
-   "windSpeed": 4.6,
-   "windGust": 11.5
+   "probabilityOfPrecipitation": 13,
+   "windSpeed": 3.5,
+   "windGust": 10.4
   },
   {
    "time": "2026-12-04T20:00:00+00:00",
    "temperature": 32.0,
-   "snowLevel": 3360,
+   "snowLevel": 3754,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 15,
-   "windSpeed": 4.6,
-   "windGust": 11.5
+   "probabilityOfPrecipitation": 13,
+   "windSpeed": 3.5,
+   "windGust": 10.4
   },
   {
    "time": "2026-12-04T21:00:00+00:00",
    "temperature": 32.0,
-   "snowLevel": 4042,
+   "snowLevel": 4226,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 15,
-   "windSpeed": 3.5,
-   "windGust": 9.2
+   "probabilityOfPrecipitation": 13,
+   "windSpeed": 2.3,
+   "windGust": 6.9
   },
   {
    "time": "2026-12-04T22:00:00+00:00",
    "temperature": 31.0,
-   "snowLevel": 4042,
+   "snowLevel": 4226,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 15,
-   "windSpeed": 3.5,
-   "windGust": 9.2
+   "probabilityOfPrecipitation": 13,
+   "windSpeed": 2.3,
+   "windGust": 6.9
   },
   {
    "time": "2026-12-04T23:00:00+00:00",
    "temperature": 30.0,
-   "snowLevel": 4042,
+   "snowLevel": 4226,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 15,
-   "windSpeed": 3.5,
-   "windGust": 9.2
+   "probabilityOfPrecipitation": 13,
+   "windSpeed": 2.3,
+   "windGust": 6.9
   },
   {
    "time": "2026-12-05T00:00:00+00:00",
    "temperature": 29.0,
-   "snowLevel": 3859,
+   "snowLevel": 4095,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 15,
+   "probabilityOfPrecipitation": 11,
    "windSpeed": 3.5,
-   "windGust": 10.4
+   "windGust": 8.1
   },
   {
    "time": "2026-12-05T01:00:00+00:00",
-   "temperature": 28.0,
-   "snowLevel": 3859,
+   "temperature": 29.0,
+   "snowLevel": 4095,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 15,
+   "probabilityOfPrecipitation": 11,
    "windSpeed": 3.5,
-   "windGust": 10.4
+   "windGust": 8.1
   },
   {
    "time": "2026-12-05T02:00:00+00:00",
-   "temperature": 27.0,
-   "snowLevel": 3859,
+   "temperature": 28.0,
+   "snowLevel": 4095,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 15,
+   "probabilityOfPrecipitation": 11,
    "windSpeed": 3.5,
-   "windGust": 10.4
+   "windGust": 8.1
   },
   {
    "time": "2026-12-05T03:00:00+00:00",
-   "temperature": 27.0,
-   "snowLevel": 3209,
+   "temperature": 28.0,
+   "snowLevel": 3596,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 15,
-   "windSpeed": 5.8,
-   "windGust": 12.7
+   "probabilityOfPrecipitation": 11,
+   "windSpeed": 6.9,
+   "windGust": 15.0
   },
   {
    "time": "2026-12-05T04:00:00+00:00",
-   "temperature": 27.0,
-   "snowLevel": 3209,
+   "temperature": 28.0,
+   "snowLevel": 3596,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 15,
-   "windSpeed": 5.8,
-   "windGust": 12.7
+   "probabilityOfPrecipitation": 11,
+   "windSpeed": 6.9,
+   "windGust": 15.0
   },
   {
    "time": "2026-12-05T05:00:00+00:00",
    "temperature": 27.0,
-   "snowLevel": 3209,
+   "snowLevel": 3596,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 15,
-   "windSpeed": 5.8,
-   "windGust": 12.7
+   "probabilityOfPrecipitation": 11,
+   "windSpeed": 6.9,
+   "windGust": 15.0
   },
   {
    "time": "2026-12-05T06:00:00+00:00",
    "temperature": 27.0,
-   "snowLevel": 3019,
+   "snowLevel": 3491,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 6,
-   "windSpeed": 8.1,
-   "windGust": 18.4
+   "probabilityOfPrecipitation": 10,
+   "windSpeed": 6.9,
+   "windGust": 16.1
   },
   {
    "time": "2026-12-05T07:00:00+00:00",
    "temperature": 27.0,
-   "snowLevel": 3019,
+   "snowLevel": 3491,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 6,
-   "windSpeed": 8.1,
-   "windGust": 18.4
+   "probabilityOfPrecipitation": 10,
+   "windSpeed": 6.9,
+   "windGust": 16.1
   },
   {
    "time": "2026-12-05T08:00:00+00:00",
    "temperature": 26.0,
-   "snowLevel": 3019,
+   "snowLevel": 3491,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 6,
-   "windSpeed": 8.1,
-   "windGust": 18.4
+   "probabilityOfPrecipitation": 10,
+   "windSpeed": 6.9,
+   "windGust": 16.1
   },
   {
    "time": "2026-12-05T09:00:00+00:00",
    "temperature": 26.0,
-   "snowLevel": 2993,
+   "snowLevel": 3419,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 6,
-   "windSpeed": 8.1,
-   "windGust": 16.1
+   "probabilityOfPrecipitation": 10,
+   "windSpeed": 5.8,
+   "windGust": 13.8
   },
   {
    "time": "2026-12-05T10:00:00+00:00",
    "temperature": 26.0,
-   "snowLevel": 2993,
+   "snowLevel": 3419,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 6,
-   "windSpeed": 8.1,
-   "windGust": 16.1
+   "probabilityOfPrecipitation": 10,
+   "windSpeed": 5.8,
+   "windGust": 13.8
   },
   {
    "time": "2026-12-05T11:00:00+00:00",
-   "temperature": 26.0,
-   "snowLevel": 2993,
+   "temperature": 27.0,
+   "snowLevel": 3419,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 6,
-   "windSpeed": 8.1,
-   "windGust": 16.1
+   "probabilityOfPrecipitation": 10,
+   "windSpeed": 5.8,
+   "windGust": 13.8
   },
   {
    "time": "2026-12-05T12:00:00+00:00",
-   "temperature": 26.0,
-   "snowLevel": 2993,
+   "temperature": 27.0,
+   "snowLevel": 3315,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 6,
-   "windSpeed": 8.1,
-   "windGust": 16.1
+   "probabilityOfPrecipitation": 8,
+   "windSpeed": 6.9,
+   "windGust": 13.8
   },
   {
    "time": "2026-12-05T13:00:00+00:00",
-   "temperature": 26.0,
-   "snowLevel": 2993,
+   "temperature": 27.0,
+   "snowLevel": 3315,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 6,
-   "windSpeed": 8.1,
-   "windGust": 16.1
+   "probabilityOfPrecipitation": 8,
+   "windSpeed": 6.9,
+   "windGust": 13.8
   },
   {
    "time": "2026-12-05T14:00:00+00:00",
-   "temperature": 26.0,
-   "snowLevel": 2993,
+   "temperature": 27.0,
+   "snowLevel": 3315,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 6,
-   "windSpeed": 8.1,
-   "windGust": 16.1
+   "probabilityOfPrecipitation": 8,
+   "windSpeed": 6.9,
+   "windGust": 13.8
   },
   {
    "time": "2026-12-05T15:00:00+00:00",
-   "temperature": 26.0,
-   "snowLevel": 2920,
+   "temperature": 27.0,
+   "snowLevel": 3157,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 6,
-   "windSpeed": 4.6,
+   "probabilityOfPrecipitation": 8,
+   "windSpeed": 3.5,
    "windGust": 10.4
   },
   {
    "time": "2026-12-05T16:00:00+00:00",
-   "temperature": 27.0,
-   "snowLevel": 2920,
+   "temperature": 28.0,
+   "snowLevel": 3157,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 6,
-   "windSpeed": 4.6,
+   "probabilityOfPrecipitation": 8,
+   "windSpeed": 3.5,
    "windGust": 10.4
   },
   {
    "time": "2026-12-05T17:00:00+00:00",
    "temperature": 29.0,
-   "snowLevel": 2920,
+   "snowLevel": 3157,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 6,
-   "windSpeed": 4.6,
+   "probabilityOfPrecipitation": 8,
+   "windSpeed": 3.5,
    "windGust": 10.4
   },
   {
    "time": "2026-12-05T18:00:00+00:00",
    "temperature": 30.0,
-   "snowLevel": 3366,
+   "snowLevel": 3629,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 12,
+   "probabilityOfPrecipitation": 11,
    "windSpeed": 2.3,
-   "windGust": 5.8
+   "windGust": 6.9
   },
   {
    "time": "2026-12-05T19:00:00+00:00",
    "temperature": 31.0,
-   "snowLevel": 3366,
+   "snowLevel": 3629,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 12,
+   "probabilityOfPrecipitation": 11,
    "windSpeed": 2.3,
-   "windGust": 5.8
+   "windGust": 6.9
   },
   {
    "time": "2026-12-05T20:00:00+00:00",
    "temperature": 32.0,
-   "snowLevel": 3366,
+   "snowLevel": 3629,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 12,
+   "probabilityOfPrecipitation": 11,
    "windSpeed": 2.3,
-   "windGust": 5.8
+   "windGust": 6.9
   },
   {
    "time": "2026-12-05T21:00:00+00:00",
    "temperature": 32.0,
-   "snowLevel": 3812,
+   "snowLevel": 4095,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 12,
+   "probabilityOfPrecipitation": 11,
    "windSpeed": 1.2,
    "windGust": 4.6
   },
   {
    "time": "2026-12-05T22:00:00+00:00",
    "temperature": 31.0,
-   "snowLevel": 3812,
+   "snowLevel": 4095,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 12,
+   "probabilityOfPrecipitation": 11,
    "windSpeed": 1.2,
    "windGust": 4.6
   },
   {
    "time": "2026-12-05T23:00:00+00:00",
-   "temperature": 29.0,
-   "snowLevel": 3812,
+   "temperature": 30.0,
+   "snowLevel": 4095,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 12,
+   "probabilityOfPrecipitation": 11,
    "windSpeed": 1.2,
    "windGust": 4.6
   },
   {
    "time": "2026-12-06T00:00:00+00:00",
-   "temperature": 28.0,
-   "snowLevel": 3727,
+   "temperature": 29.0,
+   "snowLevel": 3990,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 20,
-   "windSpeed": 1.2,
-   "windGust": 4.6
+   "probabilityOfPrecipitation": 15,
+   "windSpeed": 2.3,
+   "windGust": 5.8
   },
   {
    "time": "2026-12-06T01:00:00+00:00",
    "temperature": 28.0,
-   "snowLevel": 3727,
+   "snowLevel": 3990,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 20,
-   "windSpeed": 1.2,
-   "windGust": 4.6
+   "probabilityOfPrecipitation": 15,
+   "windSpeed": 2.3,
+   "windGust": 5.8
   },
   {
    "time": "2026-12-06T02:00:00+00:00",
    "temperature": 28.0,
-   "snowLevel": 3727,
+   "snowLevel": 3990,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 20,
-   "windSpeed": 1.2,
-   "windGust": 4.6
+   "probabilityOfPrecipitation": 15,
+   "windSpeed": 2.3,
+   "windGust": 5.8
   },
   {
    "time": "2026-12-06T03:00:00+00:00",
-   "temperature": 28.0,
-   "snowLevel": 3176,
+   "temperature": 27.0,
+   "snowLevel": 3445,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 20,
-   "windSpeed": 3.5,
-   "windGust": 8.1
+   "probabilityOfPrecipitation": 15,
+   "windSpeed": 4.6,
+   "windGust": 10.4
   },
   {
    "time": "2026-12-06T04:00:00+00:00",
-   "temperature": 28.0,
-   "snowLevel": 3176,
+   "temperature": 27.0,
+   "snowLevel": 3445,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 20,
-   "windSpeed": 3.5,
-   "windGust": 8.1
+   "probabilityOfPrecipitation": 15,
+   "windSpeed": 4.6,
+   "windGust": 10.4
   },
   {
    "time": "2026-12-06T05:00:00+00:00",
-   "temperature": 27.0,
-   "snowLevel": 3176,
+   "temperature": 26.0,
+   "snowLevel": 3445,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 20,
-   "windSpeed": 3.5,
-   "windGust": 8.1
+   "probabilityOfPrecipitation": 15,
+   "windSpeed": 4.6,
+   "windGust": 10.4
   },
   {
    "time": "2026-12-06T06:00:00+00:00",
-   "temperature": 27.0,
-   "snowLevel": 3045,
+   "temperature": 26.0,
+   "snowLevel": 3182,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 21,
-   "windSpeed": 6.9,
-   "windGust": 15.0
+   "probabilityOfPrecipitation": 9,
+   "windSpeed": 9.2,
+   "windGust": 20.7
   },
   {
    "time": "2026-12-06T07:00:00+00:00",
-   "temperature": 27.0,
-   "snowLevel": 3045,
+   "temperature": 26.0,
+   "snowLevel": 3182,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 21,
-   "windSpeed": 6.9,
-   "windGust": 15.0
+   "probabilityOfPrecipitation": 9,
+   "windSpeed": 9.2,
+   "windGust": 20.7
   },
   {
    "time": "2026-12-06T08:00:00+00:00",
    "temperature": 26.0,
-   "snowLevel": 3045,
+   "snowLevel": 3182,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 21,
-   "windSpeed": 6.9,
-   "windGust": 15.0
+   "probabilityOfPrecipitation": 9,
+   "windSpeed": 9.2,
+   "windGust": 20.7
   },
   {
    "time": "2026-12-06T09:00:00+00:00",
    "temperature": 26.0,
-   "snowLevel": 2940,
+   "snowLevel": 3019,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 21,
-   "windSpeed": 5.8,
-   "windGust": 13.8
+   "probabilityOfPrecipitation": 9,
+   "windSpeed": 9.2,
+   "windGust": 20.7
   },
   {
    "time": "2026-12-06T10:00:00+00:00",
    "temperature": 26.0,
-   "snowLevel": 2940,
+   "snowLevel": 3019,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 21,
-   "windSpeed": 5.8,
-   "windGust": 13.8
+   "probabilityOfPrecipitation": 9,
+   "windSpeed": 9.2,
+   "windGust": 20.7
   },
   {
    "time": "2026-12-06T11:00:00+00:00",
-   "temperature": 27.0,
-   "snowLevel": 2940,
+   "temperature": 26.0,
+   "snowLevel": 3019,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 21,
-   "windSpeed": 5.8,
-   "windGust": 13.8
+   "probabilityOfPrecipitation": 9,
+   "windSpeed": 9.2,
+   "windGust": 20.7
   },
   {
    "time": "2026-12-06T12:00:00+00:00",
-   "temperature": 27.0,
-   "snowLevel": 2861,
+   "temperature": 26.0,
+   "snowLevel": 2887,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 18,
-   "windSpeed": 5.8,
-   "windGust": 12.7
+   "probabilityOfPrecipitation": 6,
+   "windSpeed": 9.2,
+   "windGust": 18.4
   },
   {
    "time": "2026-12-06T13:00:00+00:00",
-   "temperature": 27.0,
-   "snowLevel": 2861,
+   "temperature": 25.0,
+   "snowLevel": 2887,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 18,
-   "windSpeed": 5.8,
-   "windGust": 12.7
+   "probabilityOfPrecipitation": 6,
+   "windSpeed": 9.2,
+   "windGust": 18.4
   },
   {
    "time": "2026-12-06T14:00:00+00:00",
-   "temperature": 27.0,
-   "snowLevel": 2861,
+   "temperature": 25.0,
+   "snowLevel": 2887,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 18,
+   "probabilityOfPrecipitation": 6,
+   "windSpeed": 9.2,
+   "windGust": 18.4
+  },
+  {
+   "time": "2026-12-06T15:00:00+00:00",
+   "temperature": 25.0,
+   "snowLevel": 2756,
+   "snowfallAmount": 0.0,
+   "quantitativePrecipitation": 0.0,
+   "probabilityOfPrecipitation": 6,
    "windSpeed": 5.8,
    "windGust": 12.7
   },
   {
-   "time": "2026-12-06T15:00:00+00:00",
-   "temperature": 27.0,
-   "snowLevel": 2782,
-   "snowfallAmount": 0.0,
-   "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 18,
-   "windSpeed": 3.5,
-   "windGust": 9.2
-  },
-  {
    "time": "2026-12-06T16:00:00+00:00",
-   "temperature": 28.0,
-   "snowLevel": 2782,
+   "temperature": 26.0,
+   "snowLevel": 2756,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 18,
-   "windSpeed": 3.5,
-   "windGust": 9.2
+   "probabilityOfPrecipitation": 6,
+   "windSpeed": 5.8,
+   "windGust": 12.7
   },
   {
    "time": "2026-12-06T17:00:00+00:00",
    "temperature": 28.0,
-   "snowLevel": 2782,
+   "snowLevel": 2756,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 18,
-   "windSpeed": 3.5,
-   "windGust": 9.2
+   "probabilityOfPrecipitation": 6,
+   "windSpeed": 5.8,
+   "windGust": 12.7
   },
   {
    "time": "2026-12-06T18:00:00+00:00",
    "temperature": 29.0,
-   "snowLevel": 3203,
+   "snowLevel": 3097,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 12,
+   "probabilityOfPrecipitation": 4,
    "windSpeed": 2.3,
-   "windGust": 6.9
+   "windGust": 8.1
   },
   {
    "time": "2026-12-06T19:00:00+00:00",
    "temperature": 30.0,
-   "snowLevel": 3203,
+   "snowLevel": 3097,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 12,
+   "probabilityOfPrecipitation": 4,
    "windSpeed": 2.3,
-   "windGust": 6.9
+   "windGust": 8.1
   },
   {
    "time": "2026-12-06T20:00:00+00:00",
-   "temperature": 30.0,
-   "snowLevel": 3203,
+   "temperature": 31.0,
+   "snowLevel": 3097,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 12,
+   "probabilityOfPrecipitation": 4,
    "windSpeed": 2.3,
-   "windGust": 6.9
+   "windGust": 8.1
   },
   {
    "time": "2026-12-06T21:00:00+00:00",
-   "temperature": 30.0,
-   "snowLevel": 3596,
+   "temperature": 31.0,
+   "snowLevel": 3694,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 12,
+   "probabilityOfPrecipitation": 4,
    "windSpeed": 2.3,
    "windGust": 5.8
   },
   {
    "time": "2026-12-06T22:00:00+00:00",
    "temperature": 30.0,
-   "snowLevel": 3596,
+   "snowLevel": 3694,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 12,
+   "probabilityOfPrecipitation": 4,
    "windSpeed": 2.3,
    "windGust": 5.8
   },
   {
    "time": "2026-12-06T23:00:00+00:00",
    "temperature": 29.0,
-   "snowLevel": 3596,
+   "snowLevel": 3694,
    "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 12,
+   "probabilityOfPrecipitation": 4,
    "windSpeed": 2.3,
    "windGust": 5.8
   },
   {
    "time": "2026-12-07T00:00:00+00:00",
    "temperature": 28.0,
-   "snowLevel": 3511,
-   "snowfallAmount": null,
+   "snowLevel": 3622,
+   "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 15,
+   "probabilityOfPrecipitation": 11,
    "windSpeed": 2.3,
-   "windGust": 6.9
+   "windGust": 5.8
   },
   {
    "time": "2026-12-07T01:00:00+00:00",
-   "temperature": null,
-   "snowLevel": 3511,
-   "snowfallAmount": null,
+   "temperature": 27.0,
+   "snowLevel": 3622,
+   "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 15,
+   "probabilityOfPrecipitation": 11,
    "windSpeed": 2.3,
-   "windGust": 6.9
+   "windGust": 5.8
   },
   {
    "time": "2026-12-07T02:00:00+00:00",
-   "temperature": null,
-   "snowLevel": 3511,
-   "snowfallAmount": null,
+   "temperature": 26.0,
+   "snowLevel": 3622,
+   "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 15,
+   "probabilityOfPrecipitation": 11,
+   "windSpeed": 2.3,
+   "windGust": 5.8
+  },
+  {
+   "time": "2026-12-07T03:00:00+00:00",
+   "temperature": 25.0,
+   "snowLevel": 3019,
+   "snowfallAmount": 0.0,
+   "quantitativePrecipitation": 0.0,
+   "probabilityOfPrecipitation": 11,
    "windSpeed": 2.3,
    "windGust": 6.9
   },
   {
-   "time": "2026-12-07T03:00:00+00:00",
-   "temperature": null,
-   "snowLevel": null,
-   "snowfallAmount": null,
+   "time": "2026-12-07T04:00:00+00:00",
+   "temperature": 24.0,
+   "snowLevel": 3019,
+   "snowfallAmount": 0.0,
    "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 15,
-   "windSpeed": null,
-   "windGust": null
+   "probabilityOfPrecipitation": 11,
+   "windSpeed": 2.3,
+   "windGust": 6.9
+  },
+  {
+   "time": "2026-12-07T05:00:00+00:00",
+   "temperature": 24.0,
+   "snowLevel": 3019,
+   "snowfallAmount": 0.0,
+   "quantitativePrecipitation": 0.0,
+   "probabilityOfPrecipitation": 11,
+   "windSpeed": 2.3,
+   "windGust": 6.9
+  },
+  {
+   "time": "2026-12-07T06:00:00+00:00",
+   "temperature": 24.0,
+   "snowLevel": 2841,
+   "snowfallAmount": 0.0,
+   "quantitativePrecipitation": 0.0,
+   "probabilityOfPrecipitation": 13,
+   "windSpeed": 4.6,
+   "windGust": 11.5
+  },
+  {
+   "time": "2026-12-07T07:00:00+00:00",
+   "temperature": 24.0,
+   "snowLevel": 2841,
+   "snowfallAmount": 0.0,
+   "quantitativePrecipitation": 0.0,
+   "probabilityOfPrecipitation": 13,
+   "windSpeed": 4.6,
+   "windGust": 11.5
+  },
+  {
+   "time": "2026-12-07T08:00:00+00:00",
+   "temperature": 24.0,
+   "snowLevel": 2841,
+   "snowfallAmount": 0.0,
+   "quantitativePrecipitation": 0.0,
+   "probabilityOfPrecipitation": 13,
+   "windSpeed": 4.6,
+   "windGust": 11.5
+  },
+  {
+   "time": "2026-12-07T09:00:00+00:00",
+   "temperature": 24.0,
+   "snowLevel": 2730,
+   "snowfallAmount": 0.0,
+   "quantitativePrecipitation": 0.0,
+   "probabilityOfPrecipitation": 13,
+   "windSpeed": 4.6,
+   "windGust": 10.4
+  },
+  {
+   "time": "2026-12-07T10:00:00+00:00",
+   "temperature": 24.0,
+   "snowLevel": 2730,
+   "snowfallAmount": 0.0,
+   "quantitativePrecipitation": 0.0,
+   "probabilityOfPrecipitation": 13,
+   "windSpeed": 4.6,
+   "windGust": 10.4
+  },
+  {
+   "time": "2026-12-07T11:00:00+00:00",
+   "temperature": 24.0,
+   "snowLevel": 2730,
+   "snowfallAmount": 0.0,
+   "quantitativePrecipitation": 0.0,
+   "probabilityOfPrecipitation": 13,
+   "windSpeed": 4.6,
+   "windGust": 10.4
+  },
+  {
+   "time": "2026-12-07T12:00:00+00:00",
+   "temperature": 24.0,
+   "snowLevel": 2730,
+   "snowfallAmount": 0.0,
+   "quantitativePrecipitation": 0.0,
+   "probabilityOfPrecipitation": 23,
+   "windSpeed": 5.8,
+   "windGust": 12.7
   }
  ]
 }
