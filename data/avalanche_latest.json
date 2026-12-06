@@ -1,18 +1,18 @@
 {
- "fetched": "2026-12-05T17:00",
+ "fetched": "2026-12-05T20:02",
  "product_type": "forecast",
- "published": "2026-12-05T02:00:00+00:00",
- "expires": "2026-12-06T02:00:00+00:00",
+ "published": "2026-12-06T02:00:00+00:00",
+ "expires": "2026-12-07T02:00:00+00:00",
  "danger": [
   {
    "lower": null,
-   "upper": 2,
+   "upper": 1,
    "middle": 1,
    "valid_day": "current"
   },
   {
    "lower": null,
-   "upper": 2,
+   "upper": 1,
    "middle": 1,
    "valid_day": "tomorrow"
   }
