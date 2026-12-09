@@ -16,3 +16,11 @@ A personal dashboard that combines snow history, the weather forecast, and avala
 - [NRCS SNOTEL](https://www.nrcs.usda.gov/resources/data-and-reports/snow-and-water-interactive-map): Corral Pass station
 
 All NWAC content belongs to the Northwest Avalanche Center.
+
+## Data saved for snowpack analysis
+
+Each run also builds up history for a later look at what makes the snowpack stable. The dashboard doesn't use these:
+
+- `data/snotel_daily.csv`: daily max/min/avg air temperature at Corral Pass (`temp_max_f`, `temp_min_f`, `temp_avg_f`), from Sept 1987 on.
+- `data/nwac_skiarea_hourly.csv`: NWAC Crystal Mt Ski Area station, hourly: wind (min/avg/gust/direction) at 6,830 ft; temperature and humidity at 6,830 and 4,540 ft; precipitation, new snow and depth at 4,540 ft. Starts Nov 9, 2026. NWAC's table only goes back 30 days, so a gap longer than that can't be filled (`python fetch_nwac.py 30d` fills a shorter one).
+- `data/avalanche_history.csv`: one row per NWAC West Slopes South forecast, with danger by elevation for today and tomorrow and the avalanche problems (`name|likelihood|size`). Past seasons back to 2019-20 were loaded once with `backfill_avy.py`.

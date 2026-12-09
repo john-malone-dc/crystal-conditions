@@ -15,8 +15,11 @@ BASE_FT = 4400
 SUMMIT_FT = 7012
 
 # NWAC Green Valley station (scraped once per run)
-NWAC_URL = "https://nwac.us/weather/stations/crystal-mt-green-valley?range=table&period=7d"
+NWAC_URL = "https://nwac.us/weather/stations/crystal-mt-green-valley?range=table&period={period}"
 NWAC_PAGE = "https://nwac.us/weather/stations/crystal-mt-green-valley"
+# NWAC Crystal Mt Ski Area station: wind at 6,830 ft, hourly precip at 4,540 ft. Saved for later
+# snowpack analysis only; the dashboard doesn't read it. The table serves at most 30 days.
+NWAC_SKI_URL = "https://nwac.us/weather/stations/crystal-mt-ski-area?range=table&period={period}"
 
 # NRCS SNOTEL - Corral Pass, 5,810 ft, ~6 mi north of Crystal
 SNOTEL_TRIPLET = "418:WA:SNTL"
