@@ -1,10 +1,10 @@
 {
- "fetched": "2026-12-10T08:00",
+ "fetched": "2026-12-10T11:00",
  "issued": "2026-12-10T08:10:37+00:00",
  "periods": [
   {
    "name": "Today",
-   "startTime": "2026-12-10T06:00:00-08:00",
+   "startTime": "2026-12-10T08:00:00-08:00",
    "isDaytime": true,
    "temperature": 36,
    "windSpeed": "14 to 25 mph",
@@ -144,36 +144,6 @@
   }
  ],
  "hourly": [
-  {
-   "time": "2026-12-10T16:00:00+00:00",
-   "temperature": 36.0,
-   "snowLevel": 5748,
-   "snowfallAmount": 0.0,
-   "quantitativePrecipitation": 0.003,
-   "probabilityOfPrecipitation": 47,
-   "windSpeed": 24.2,
-   "windGust": 49.5
-  },
-  {
-   "time": "2026-12-10T17:00:00+00:00",
-   "temperature": 35.0,
-   "snowLevel": 5748,
-   "snowfallAmount": 0.0,
-   "quantitativePrecipitation": 0.003,
-   "probabilityOfPrecipitation": 53,
-   "windSpeed": 25.3,
-   "windGust": 50.6
-  },
-  {
-   "time": "2026-12-10T18:00:00+00:00",
-   "temperature": 36.0,
-   "snowLevel": 5564,
-   "snowfallAmount": 0.55,
-   "quantitativePrecipitation": 0.088,
-   "probabilityOfPrecipitation": 68,
-   "windSpeed": 25.3,
-   "windGust": 50.6
-  },
   {
    "time": "2026-12-10T19:00:00+00:00",
    "temperature": 35.0,
@@ -1823,6 +1793,36 @@
    "probabilityOfPrecipitation": 29,
    "windSpeed": 6.9,
    "windGust": 16.1
+  },
+  {
+   "time": "2026-12-17T16:00:00+00:00",
+   "temperature": 27.0,
+   "snowLevel": 2992,
+   "snowfallAmount": 0.0,
+   "quantitativePrecipitation": 0.0,
+   "probabilityOfPrecipitation": 29,
+   "windSpeed": 6.9,
+   "windGust": 16.1
+  },
+  {
+   "time": "2026-12-17T17:00:00+00:00",
+   "temperature": 29.0,
+   "snowLevel": 2992,
+   "snowfallAmount": 0.0,
+   "quantitativePrecipitation": 0.0,
+   "probabilityOfPrecipitation": 29,
+   "windSpeed": 6.9,
+   "windGust": 16.1
+  },
+  {
+   "time": "2026-12-17T18:00:00+00:00",
+   "temperature": 30.0,
+   "snowLevel": 3412,
+   "snowfallAmount": 0.0,
+   "quantitativePrecipitation": 0.0,
+   "probabilityOfPrecipitation": 29,
+   "windSpeed": 4.6,
+   "windGust": 11.5
   }
  ]
 }
