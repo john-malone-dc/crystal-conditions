@@ -1,15 +1,15 @@
 {
- "fetched": "2026-12-22T14:00",
+ "fetched": "2026-12-22T17:01",
  "issued": "2026-12-22T18:26:14+00:00",
  "periods": [
   {
    "name": "This Afternoon",
-   "startTime": "2026-12-22T14:00:00-08:00",
+   "startTime": "2026-12-22T17:00:00-08:00",
    "isDaytime": true,
    "temperature": 22,
    "windSpeed": "6 mph",
-   "shortForecast": "Mostly Sunny",
-   "detailedForecast": "Mostly sunny. High near 22, with temperatures falling to around 17 in the afternoon. Wind chill values as low as 9. West wind around 6 mph.",
+   "shortForecast": "Partly Sunny",
+   "detailedForecast": "Partly sunny. High near 22, with temperatures falling to around 17 in the afternoon. Wind chill values as low as 9. West wind around 6 mph.",
    "pop": 3
   },
   {
@@ -144,36 +144,6 @@
   }
  ],
  "hourly": [
-  {
-   "time": "2026-12-22T22:00:00+00:00",
-   "temperature": 22.0,
-   "snowLevel": 137,
-   "snowfallAmount": 0.0,
-   "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 0,
-   "windSpeed": 5.8,
-   "windGust": 11.5
-  },
-  {
-   "time": "2026-12-22T23:00:00+00:00",
-   "temperature": 20.0,
-   "snowLevel": 137,
-   "snowfallAmount": 0.0,
-   "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 1,
-   "windSpeed": 4.6,
-   "windGust": 10.4
-  },
-  {
-   "time": "2026-12-23T00:00:00+00:00",
-   "temperature": 20.0,
-   "snowLevel": 131,
-   "snowfallAmount": 0.0,
-   "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 3,
-   "windSpeed": 4.6,
-   "windGust": 9.2
-  },
   {
    "time": "2026-12-23T01:00:00+00:00",
    "temperature": 17.0,
@@ -1823,6 +1793,36 @@
    "probabilityOfPrecipitation": 44,
    "windSpeed": 17.3,
    "windGust": 32.2
+  },
+  {
+   "time": "2026-12-29T22:00:00+00:00",
+   "temperature": 27.0,
+   "snowLevel": 2153,
+   "snowfallAmount": 0.0,
+   "quantitativePrecipitation": 0.0,
+   "probabilityOfPrecipitation": 44,
+   "windSpeed": 17.3,
+   "windGust": 32.2
+  },
+  {
+   "time": "2026-12-29T23:00:00+00:00",
+   "temperature": 26.0,
+   "snowLevel": 2153,
+   "snowfallAmount": 0.0,
+   "quantitativePrecipitation": 0.0,
+   "probabilityOfPrecipitation": 44,
+   "windSpeed": 17.3,
+   "windGust": 32.2
+  },
+  {
+   "time": "2026-12-30T00:00:00+00:00",
+   "temperature": 25.0,
+   "snowLevel": 2258,
+   "snowfallAmount": null,
+   "quantitativePrecipitation": 0.003,
+   "probabilityOfPrecipitation": 73,
+   "windSpeed": 17.3,
+   "windGust": 33.4
   }
  ]
 }
