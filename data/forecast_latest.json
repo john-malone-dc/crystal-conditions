@@ -1,19 +1,9 @@
 {
- "fetched": "2026-12-26T05:00",
- "issued": "2026-12-26T07:55:49+00:00",
+ "fetched": "2026-12-26T08:00",
+ "issued": "2026-12-26T12:56:02+00:00",
  "periods": [
   {
-   "name": "Overnight",
-   "startTime": "2026-12-26T00:00:00-08:00",
-   "isDaytime": false,
-   "temperature": 19,
-   "windSpeed": "28 to 31 mph",
-   "shortForecast": "Snow",
-   "detailedForecast": "Snow after 4am. Mostly cloudy. Low around 19, with temperatures rising to around 25 overnight. Wind chill values as low as 4. Southeast wind 28 to 31 mph, with gusts as high as 58 mph. Chance of precipitation is 100%. New snow accumulation of 2 to 4 inches possible.",
-   "pop": 98
-  },
-  {
-   "name": "Saturday",
+   "name": "Today",
    "startTime": "2026-12-26T06:00:00-08:00",
    "isDaytime": true,
    "temperature": 28,
@@ -23,7 +13,7 @@
    "pop": 99
   },
   {
-   "name": "Saturday Night",
+   "name": "Tonight",
    "startTime": "2026-12-26T18:00:00-08:00",
    "isDaytime": false,
    "temperature": 23,
@@ -39,7 +29,7 @@
    "temperature": 30,
    "windSpeed": "9 to 16 mph",
    "shortForecast": "Chance Light Snow then Mostly Cloudy",
-   "detailedForecast": "A chance of snow between 9am and 10am. Mostly cloudy, with a high near 30. Wind chill values as low as 15. South southeast wind 9 to 16 mph, with gusts as high as 35 mph. Chance of precipitation is 30%. New snow accumulation of less than half an inch possible.",
+   "detailedForecast": "A chance of snow between 9am and 10am. Mostly cloudy. High near 30, with temperatures falling to around 27 in the afternoon. Wind chill values as low as 15. South southeast wind 9 to 16 mph, with gusts as high as 35 mph. Chance of precipitation is 30%. New snow accumulation of less than half an inch possible.",
    "pop": 26
   },
   {
@@ -49,7 +39,7 @@
    "temperature": 22,
    "windSpeed": "16 to 29 mph",
    "shortForecast": "Mostly Cloudy",
-   "detailedForecast": "Mostly cloudy, with a low around 22. Southeast wind 16 to 29 mph, with gusts as high as 52 mph.",
+   "detailedForecast": "Mostly cloudy, with a low around 22. Wind chill values as low as 7. Southeast wind 16 to 29 mph, with gusts as high as 52 mph.",
    "pop": 8
   },
   {
@@ -59,7 +49,7 @@
    "temperature": 28,
    "windSpeed": "13 to 30 mph",
    "shortForecast": "Light Snow Likely",
-   "detailedForecast": "Snow likely after 10am. Mostly cloudy, with a high near 28. Chance of precipitation is 60%. New snow accumulation of less than half an inch possible.",
+   "detailedForecast": "Snow likely after 10am. Mostly cloudy, with a high near 28. Southeast wind 13 to 30 mph, with gusts as high as 55 mph. Chance of precipitation is 60%. New snow accumulation of less than half an inch possible.",
    "pop": 63
   },
   {
@@ -69,7 +59,7 @@
    "temperature": 23,
    "windSpeed": "10 to 14 mph",
    "shortForecast": "Light Snow Likely",
-   "detailedForecast": "Snow likely. Mostly cloudy, with a low around 23. New snow accumulation of less than one inch possible.",
+   "detailedForecast": "Snow likely. Mostly cloudy, with a low around 23. Chance of precipitation is 60%. New snow accumulation of less than one inch possible.",
    "pop": 63
   },
   {
@@ -141,39 +131,19 @@
    "shortForecast": "Chance Light Snow",
    "detailedForecast": "A chance of snow. Mostly cloudy, with a high near 28.",
    "pop": 37
+  },
+  {
+   "name": "Friday Night",
+   "startTime": "2027-01-01T18:00:00-08:00",
+   "isDaytime": false,
+   "temperature": 20,
+   "windSpeed": "3 to 7 mph",
+   "shortForecast": "Slight Chance Light Snow",
+   "detailedForecast": "A slight chance of snow. Mostly cloudy, with a low around 20.",
+   "pop": 23
   }
  ],
  "hourly": [
-  {
-   "time": "2026-12-26T13:00:00+00:00",
-   "temperature": 25.0,
-   "snowLevel": 2730,
-   "snowfallAmount": 0.417,
-   "quantitativePrecipitation": 0.032,
-   "probabilityOfPrecipitation": 98,
-   "windSpeed": 29.9,
-   "windGust": 57.5
-  },
-  {
-   "time": "2026-12-26T14:00:00+00:00",
-   "temperature": 25.0,
-   "snowLevel": 2730,
-   "snowfallAmount": 0.417,
-   "quantitativePrecipitation": 0.032,
-   "probabilityOfPrecipitation": 96,
-   "windSpeed": 29.9,
-   "windGust": 56.4
-  },
-  {
-   "time": "2026-12-26T15:00:00+00:00",
-   "temperature": 26.0,
-   "snowLevel": 2960,
-   "snowfallAmount": 0.417,
-   "quantitativePrecipitation": 0.032,
-   "probabilityOfPrecipitation": 88,
-   "windSpeed": 28.8,
-   "windGust": 52.9
-  },
   {
    "time": "2026-12-26T16:00:00+00:00",
    "temperature": 25.0,
@@ -1823,6 +1793,36 @@
    "probabilityOfPrecipitation": 23,
    "windSpeed": 6.9,
    "windGust": 13.8
+  },
+  {
+   "time": "2027-01-02T13:00:00+00:00",
+   "temperature": 21.0,
+   "snowLevel": 1627,
+   "snowfallAmount": 0.0,
+   "quantitativePrecipitation": 0.0,
+   "probabilityOfPrecipitation": 23,
+   "windSpeed": 6.9,
+   "windGust": 13.8
+  },
+  {
+   "time": "2027-01-02T14:00:00+00:00",
+   "temperature": 21.0,
+   "snowLevel": 1627,
+   "snowfallAmount": 0.0,
+   "quantitativePrecipitation": 0.0,
+   "probabilityOfPrecipitation": 23,
+   "windSpeed": 6.9,
+   "windGust": 13.8
+  },
+  {
+   "time": "2027-01-02T15:00:00+00:00",
+   "temperature": 22.0,
+   "snowLevel": 1444,
+   "snowfallAmount": 0.0,
+   "quantitativePrecipitation": 0.0,
+   "probabilityOfPrecipitation": 23,
+   "windSpeed": 5.8,
+   "windGust": 12.7
   }
  ]
 }
