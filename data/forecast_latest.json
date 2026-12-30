@@ -1,10 +1,10 @@
 {
- "fetched": "2026-12-29T14:00",
+ "fetched": "2026-12-29T17:00",
  "issued": "2026-12-29T21:15:44+00:00",
  "periods": [
   {
    "name": "This Afternoon",
-   "startTime": "2026-12-29T14:00:00-08:00",
+   "startTime": "2026-12-29T16:00:00-08:00",
    "isDaytime": true,
    "temperature": 30,
    "windSpeed": "23 mph",
@@ -144,36 +144,6 @@
   }
  ],
  "hourly": [
-  {
-   "time": "2026-12-29T22:00:00+00:00",
-   "temperature": 29.0,
-   "snowLevel": 3753,
-   "snowfallAmount": 0.133,
-   "quantitativePrecipitation": 0.012,
-   "probabilityOfPrecipitation": 66,
-   "windSpeed": 20.7,
-   "windGust": 42.6
-  },
-  {
-   "time": "2026-12-29T23:00:00+00:00",
-   "temperature": 28.0,
-   "snowLevel": 3753,
-   "snowfallAmount": 0.133,
-   "quantitativePrecipitation": 0.012,
-   "probabilityOfPrecipitation": 74,
-   "windSpeed": 20.7,
-   "windGust": 42.6
-  },
-  {
-   "time": "2026-12-30T00:00:00+00:00",
-   "temperature": 28.0,
-   "snowLevel": 3701,
-   "snowfallAmount": 0.433,
-   "quantitativePrecipitation": 0.035,
-   "probabilityOfPrecipitation": 91,
-   "windSpeed": 20.7,
-   "windGust": 41.4
-  },
   {
    "time": "2026-12-30T01:00:00+00:00",
    "temperature": 28.0,
@@ -1823,6 +1793,36 @@
    "probabilityOfPrecipitation": 62,
    "windSpeed": 8.1,
    "windGust": 19.6
+  },
+  {
+   "time": "2027-01-05T22:00:00+00:00",
+   "temperature": 30.0,
+   "snowLevel": 3483,
+   "snowfallAmount": 0.15,
+   "quantitativePrecipitation": 0.015,
+   "probabilityOfPrecipitation": 62,
+   "windSpeed": 8.1,
+   "windGust": 19.6
+  },
+  {
+   "time": "2027-01-05T23:00:00+00:00",
+   "temperature": 28.0,
+   "snowLevel": 3483,
+   "snowfallAmount": 0.15,
+   "quantitativePrecipitation": 0.015,
+   "probabilityOfPrecipitation": 62,
+   "windSpeed": 8.1,
+   "windGust": 19.6
+  },
+  {
+   "time": "2027-01-06T00:00:00+00:00",
+   "temperature": 27.0,
+   "snowLevel": 3693,
+   "snowfallAmount": null,
+   "quantitativePrecipitation": 0.025,
+   "probabilityOfPrecipitation": 64,
+   "windSpeed": 9.2,
+   "windGust": 21.9
   }
  ]
 }
