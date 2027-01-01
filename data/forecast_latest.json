@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-31T14:00",
+ "fetched": "2026-12-31T17:00",
  "issued": "2026-12-31T21:25:42+00:00",
  "periods": [
   {
@@ -144,36 +144,6 @@
   }
  ],
  "hourly": [
-  {
-   "time": "2026-12-31T22:00:00+00:00",
-   "temperature": 27.0,
-   "snowLevel": 2651,
-   "snowfallAmount": 0.0,
-   "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 16,
-   "windSpeed": 8.1,
-   "windGust": 17.3
-  },
-  {
-   "time": "2026-12-31T23:00:00+00:00",
-   "temperature": 27.0,
-   "snowLevel": 2651,
-   "snowfallAmount": 0.0,
-   "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 19,
-   "windSpeed": 6.9,
-   "windGust": 15.0
-  },
-  {
-   "time": "2027-01-01T00:00:00+00:00",
-   "temperature": 26.0,
-   "snowLevel": 2572,
-   "snowfallAmount": 0.0,
-   "quantitativePrecipitation": 0.0,
-   "probabilityOfPrecipitation": 8,
-   "windSpeed": 5.8,
-   "windGust": 12.7
-  },
   {
    "time": "2027-01-01T01:00:00+00:00",
    "temperature": 24.0,
@@ -1823,6 +1793,36 @@
    "probabilityOfPrecipitation": 87,
    "windSpeed": 15.0,
    "windGust": 35.7
+  },
+  {
+   "time": "2027-01-07T22:00:00+00:00",
+   "temperature": 34.0,
+   "snowLevel": 4462,
+   "snowfallAmount": 0.3,
+   "quantitativePrecipitation": 0.032,
+   "probabilityOfPrecipitation": 87,
+   "windSpeed": 15.0,
+   "windGust": 35.7
+  },
+  {
+   "time": "2027-01-07T23:00:00+00:00",
+   "temperature": 33.0,
+   "snowLevel": 4462,
+   "snowfallAmount": 0.3,
+   "quantitativePrecipitation": 0.032,
+   "probabilityOfPrecipitation": 87,
+   "windSpeed": 15.0,
+   "windGust": 35.7
+  },
+  {
+   "time": "2027-01-08T00:00:00+00:00",
+   "temperature": 32.0,
+   "snowLevel": 4357,
+   "snowfallAmount": null,
+   "quantitativePrecipitation": 0.028,
+   "probabilityOfPrecipitation": 87,
+   "windSpeed": 11.5,
+   "windGust": 27.6
   }
  ]
 }
